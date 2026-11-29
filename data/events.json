@@ -1,78 +1,15 @@
 {
-  "generated_at": "2026-11-28T17:23:11.928157+00:00",
+  "generated_at": "2026-11-29T17:26:57.999315+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 691
+      "raw_count": 688
     },
     "engage": {
       "raw_count": 224
     }
   },
   "events": [
-    {
-      "id": "unl:204121-981521@events.unl.edu",
-      "source": "unl",
-      "title": "The Mill Coffee and Bistro Thanksgiving Hours",
-      "start": "2026-11-29T13:00:00+00:00",
-      "end": "2026-11-30T00:00:00+00:00",
-      "location": "The Mill Coffee & Bistro Room",
-      "org": "The Mill Coffee & Bistro",
-      "category": null,
-      "url": "http://events.unl.edu/2026/11/29/204121/",
-      "description": "The Mill Coffee & Bistro's adjusted hours over Thanksgiving are as follows:\nNov. 25: CLOSED\nNov. 26: CLOSED\nNov. 27: 7 a.m. - 6 p.m. \nNov. 28: 9 a.m. - 2 p.m. \nNov. 29: 9 a.m. - 2 p.m.",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981551@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-11-29T14:00:00+00:00",
-      "end": "2026-11-30T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/11/29/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 31,
-      "other_dates": [
-        "2026-11-30T14:00:00+00:00",
-        "2026-12-01T14:00:00+00:00",
-        "2026-12-02T14:00:00+00:00",
-        "2026-12-03T14:00:00+00:00",
-        "2026-12-04T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978300@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-11-29T15:00:00+00:00",
-      "end": "2026-11-29T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/11/29/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-11-30T15:00:00+00:00",
-        "2026-12-01T15:00:00+00:00",
-        "2026-12-02T15:00:00+00:00",
-        "2026-12-03T15:00:00+00:00",
-        "2026-12-04T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:203101@events.unl.edu",
       "source": "unl",
@@ -91,6 +28,29 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204198-981552@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-11-30T14:00:00+00:00",
+      "end": "2026-12-01T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/11/30/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 30,
+      "other_dates": [
+        "2026-12-01T14:00:00+00:00",
+        "2026-12-02T14:00:00+00:00",
+        "2026-12-03T14:00:00+00:00",
+        "2026-12-04T14:00:00+00:00",
+        "2026-12-05T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204064-981498@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Innovation Campus Food Drive",
@@ -104,6 +64,29 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978301@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-11-30T15:00:00+00:00",
+      "end": "2026-11-30T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/11/30/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-01T15:00:00+00:00",
+        "2026-12-02T15:00:00+00:00",
+        "2026-12-03T15:00:00+00:00",
+        "2026-12-04T15:00:00+00:00",
+        "2026-12-05T15:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1657,10 +1640,11 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 3,
+      "occurrence_count": 4,
       "other_dates": [
         "2027-01-14T00:30:00+00:00",
-        "2027-01-21T00:30:00+00:00"
+        "2027-01-21T00:30:00+00:00",
+        "2027-01-28T00:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -4376,7 +4360,7 @@
       "noise_reason": null
     },
     {
-      "id": "unl:201988@events.unl.edu",
+      "id": "unl:201987@events.unl.edu",
       "source": "unl",
       "title": "3-on-3 Bubble Soccer Tournament",
       "start": "2026-12-11T01:00:00+00:00",
@@ -4384,7 +4368,7 @@
       "location": "Campus Recreation Center Room",
       "org": "Aaron Dueker",
       "category": null,
-      "url": "http://events.unl.edu/2026/12/10/201988/",
+      "url": "http://events.unl.edu/2026/12/10/201987/",
       "description": "Entry Fee: $40\n\nPlay Begins: Friday, December 11\n\nLeagues: Open, Co-Rec, Men's, Women's",
       "units": [],
       "occurrence_count": 1,
@@ -5241,8 +5225,10 @@
       "url": "http://events.unl.edu/2027/01/20/204402/",
       "description": "The League of Extraordinary Boulders (LXB) is a four-week team climbing competition where groups of three climbers tackle brand-new bouldering routes each week and earn points based on route completion (and fun bonus challenges!).\n\nThis is a great opportunity to learn from experienced climbers, find new climbing…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-28T01:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -5376,6 +5362,116 @@
       "units": [
         "casnr"
       ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203792@events.unl.edu",
+      "source": "unl",
+      "title": "Benefits of Adopting PFA-S in School Settings",
+      "start": "2027-01-27T17:30:00+00:00",
+      "end": "2027-01-27T18:00:00+00:00",
+      "location": "Zoom (https://go.unl.edu/pfa-s_lunchandlearn)",
+      "org": "Jason Shonerd",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/27/203792/",
+      "description": "Join us for this free webinar with Dr. Denise Bulling focused on Psychological First Aid for Schools in the context of school settings and ways Nebraska schools are implementing these practices. \n\n1. Describe how Psychological First Aid for Schools (PFA-S) can be used within school settings. \n2. Identify ways Nebraska…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202079@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Columbus",
+      "start": "2027-01-28T14:30:00+00:00",
+      "end": "2027-01-28T23:00:00+00:00",
+      "location": "AG Park Exhibit Hall Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/28/202079/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202080@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Lincoln",
+      "start": "2027-01-28T14:30:00+00:00",
+      "end": "2027-01-28T23:00:00+00:00",
+      "location": "Lancaster County Extension Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/28/202080/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202081@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Omaha",
+      "start": "2027-01-28T14:30:00+00:00",
+      "end": "2027-01-28T23:00:00+00:00",
+      "location": "Douglas-Sarpy County Extension Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/28/202081/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202082@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Scottsbluff",
+      "start": "2027-01-28T14:30:00+00:00",
+      "end": "2027-01-28T23:00:00+00:00",
+      "location": "Panhandle Research and Extension Center Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/28/202082/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203693@events.unl.edu",
+      "source": "unl",
+      "title": "NRICH: Confessions of a Chronic Overachiever",
+      "start": "2027-01-28T16:00:00+00:00",
+      "end": "2027-01-28T17:30:00+00:00",
+      "location": "Nebraska Union Room Platte River Room",
+      "org": "Organizational Development and Training",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/28/203693/",
+      "description": "Chances are you've been to workshops and professional development sessions on burnout before. Maybe you know what you need to do to fix it: take a mental health day, set up better boundaries, or just sleep more. But have you ever evaluated your relationship with achievement? There's nothing wrong with being great at…",
+      "units": [],
       "occurrence_count": 1,
       "other_dates": [],
       "noise_penalty": 0,
