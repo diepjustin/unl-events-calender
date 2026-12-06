@@ -1,101 +1,15 @@
 {
-  "generated_at": "2026-12-05T17:46:09.602218+00:00",
+  "generated_at": "2026-12-06T17:40:37.007640+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 649
+      "raw_count": 643
     },
     "engage": {
-      "raw_count": 136
+      "raw_count": 129
     }
   },
   "events": [
-    {
-      "id": "unl:203615@events.unl.edu",
-      "source": "unl",
-      "title": "Bowling at Husker Bowling Center",
-      "start": "2026-12-05T19:00:00+00:00",
-      "end": "2026-12-06T05:55:00+00:00",
-      "location": "Nebraska East Union Room Husker Bowling Center",
-      "org": "Strategic Events",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/05/203615/",
-      "description": "*Spare* yourself the stress of finals and take a break from studying with a FREE round of bowling at the Husker Bowling Center!\n\nLocated on the 1st floor of the Nebraska East Union, the Husker Bowling Center is the perfect spot to unwind, recharge and enjoy some friendly competition before finals week.\n\nFree and open…",
-      "units": [],
-      "occurrence_count": 4,
-      "other_dates": [
-        "2026-12-06T19:00:00+00:00",
-        "2026-12-12T19:00:00+00:00",
-        "2026-12-13T19:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200816@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Steel Fundraiser",
-      "start": "2026-12-05T21:30:00+00:00",
-      "end": "2026-12-05T21:30:00+00:00",
-      "location": "Westbrook Performance Hall Room",
-      "org": "Emily Salgado",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/05/200816/",
-      "description": "TBD",
-      "units": [
-        "music"
-      ],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981558@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-06T14:00:00+00:00",
-      "end": "2026-12-07T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/06/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 24,
-      "other_dates": [
-        "2026-12-07T14:00:00+00:00",
-        "2026-12-08T14:00:00+00:00",
-        "2026-12-09T14:00:00+00:00",
-        "2026-12-10T14:00:00+00:00",
-        "2026-12-11T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978307@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-06T15:00:00+00:00",
-      "end": "2026-12-06T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/06/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-07T15:00:00+00:00",
-        "2026-12-08T15:00:00+00:00",
-        "2026-12-09T15:00:00+00:00",
-        "2026-12-10T15:00:00+00:00",
-        "2026-12-11T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "engage:12616877",
       "source": "engage",
@@ -111,6 +25,26 @@
       "occurrence_count": 2,
       "other_dates": [
         "2026-12-13T18:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203616@events.unl.edu",
+      "source": "unl",
+      "title": "Bowling at Husker Bowling Center",
+      "start": "2026-12-06T19:00:00+00:00",
+      "end": "2026-12-07T02:00:00+00:00",
+      "location": "Nebraska East Union Room Husker Bowling Center",
+      "org": "Strategic Events",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/06/203616/",
+      "description": "*Spare* yourself the stress of finals and take a break from studying with a FREE round of bowling at the Husker Bowling Center!\n\nLocated on the 1st floor of the Nebraska East Union, the Husker Bowling Center is the perfect spot to unwind, recharge and enjoy some friendly competition before finals week.\n\nFree and open…",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2026-12-12T19:00:00+00:00",
+        "2026-12-13T19:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -273,6 +207,29 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204198-981559@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-07T14:00:00+00:00",
+      "end": "2026-12-08T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/07/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 23,
+      "other_dates": [
+        "2026-12-08T14:00:00+00:00",
+        "2026-12-09T14:00:00+00:00",
+        "2026-12-10T14:00:00+00:00",
+        "2026-12-11T14:00:00+00:00",
+        "2026-12-12T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204275@events.unl.edu",
       "source": "unl",
       "title": "Free Coffee at Dinsdale",
@@ -286,6 +243,29 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978308@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-07T15:00:00+00:00",
+      "end": "2026-12-07T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/07/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-08T15:00:00+00:00",
+        "2026-12-09T15:00:00+00:00",
+        "2026-12-10T15:00:00+00:00",
+        "2026-12-11T15:00:00+00:00",
+        "2026-12-12T15:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3321,10 +3301,11 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 3,
+      "occurrence_count": 4,
       "other_dates": [
         "2027-01-21T00:30:00+00:00",
-        "2027-01-28T00:30:00+00:00"
+        "2027-01-28T00:30:00+00:00",
+        "2027-02-04T00:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3523,9 +3504,10 @@
       "url": "http://events.unl.edu/2027/01/20/204402/",
       "description": "The League of Extraordinary Boulders (LXB) is a four-week team climbing competition where groups of three climbers tackle brand-new bouldering routes each week and earn points based on route completion (and fun bonus challenges!).\n\nThis is a great opportunity to learn from experienced climbers, find new climbing…",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-28T01:00:00+00:00"
+        "2027-01-28T01:00:00+00:00",
+        "2027-02-04T01:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -4059,6 +4041,82 @@
       "url": "http://events.unl.edu/2027/02/03/202658/",
       "description": "Providing UNL students with free and discreet access to basic clothing items and accessories.\n\nItems available at Husker Closet Pop-Up:\n* Everyday basics and trendy clothing for ages 18-25 years, in adult sizes\n* Pants: jeans, leggings, joggers, shorts\n* Tops: t-shirts, blouses, button-up shirts, \n* Sweaters, hoodies,…",
       "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202058@events.unl.edu",
+      "source": "unl",
+      "title": "Initial Pesticide Training - North Platte",
+      "start": "2027-02-04T14:30:00+00:00",
+      "end": "2027-02-04T23:00:00+00:00",
+      "location": "West Central Research and Extension Center Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/04/202058/",
+      "description": "Initial Training for commercial/noncommercial applicators.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202083@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Grand Island",
+      "start": "2027-02-04T14:30:00+00:00",
+      "end": "2027-02-04T23:00:00+00:00",
+      "location": "Hall County Extension Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/04/202083/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202084@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - Norfolk",
+      "start": "2027-02-04T14:30:00+00:00",
+      "end": "2027-02-04T23:00:00+00:00",
+      "location": "Madison County Extension Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/04/202084/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204100@events.unl.edu",
+      "source": "unl",
+      "title": "Agriculture, Food & Natural Resources Career Fair",
+      "start": "2027-02-04T17:00:00+00:00",
+      "end": "2027-02-04T21:00:00+00:00",
+      "location": "Nebraska East Union Room",
+      "org": "Career Services",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/04/204100/",
+      "description": "The Spring 2027 University Fairs are your chance to meet employers, explore career paths and discover opportunities across a variety of industries. Whether you're searching for a job or internship, building your professional network or simply exploring, there's something for everyone. Come as you are, or use our…",
+      "units": [
+        "casnr"
+      ],
       "occurrence_count": 1,
       "other_dates": [],
       "noise_penalty": 0,
