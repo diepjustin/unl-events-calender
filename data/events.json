@@ -1,117 +1,15 @@
 {
-  "generated_at": "2026-12-16T04:08:22.465652+00:00",
+  "generated_at": "2026-12-16T19:18:08.644567+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 576
+      "raw_count": 573
     },
     "engage": {
-      "raw_count": 27
+      "raw_count": 31
     }
   },
   "events": [
-    {
-      "id": "unl:204661-981916@events.unl.edu",
-      "source": "unl",
-      "title": "Finals Fuel",
-      "start": "2026-12-16T13:00:00+00:00",
-      "end": "2026-12-16T13:00:00+00:00",
-      "location": "City and East Campuses Room Nebraska Union Welcome Desk and the Nebraska East Union Starbucks",
-      "org": "Nebraska Unions",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/204661/",
-      "description": "Interim Chancellor Katherine Ankerson is providing free drip coffee from Starbucks in the Nebraska and Nebraska East unions during finals week, December 14-18. The coffee will be available at the Nebraska Union Welcome Desk and directly from the Nebraska East Union Starbucks.\n\nNebraska Union Welcome Desk\nDecember…",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2026-12-17T13:00:00+00:00",
-        "2026-12-18T13:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981568@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-16T14:00:00+00:00",
-      "end": "2026-12-17T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 14,
-      "other_dates": [
-        "2026-12-17T14:00:00+00:00",
-        "2026-12-18T14:00:00+00:00",
-        "2026-12-19T14:00:00+00:00",
-        "2026-12-20T14:00:00+00:00",
-        "2026-12-21T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978317@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-16T15:00:00+00:00",
-      "end": "2026-12-16T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-17T15:00:00+00:00",
-        "2026-12-18T15:00:00+00:00",
-        "2026-12-19T15:00:00+00:00",
-        "2026-12-20T15:00:00+00:00",
-        "2026-12-21T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:202991@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Rural Poll Webinar",
-      "start": "2026-12-16T18:00:00+00:00",
-      "end": "2026-12-16T19:00:00+00:00",
-      "location": "",
-      "org": "Becky Vogt",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/202991/",
-      "description": "Join us for a presentation and discussion on the 2026 Nebraska Rural Poll results around Leadership and Sustainable Products and Practices.",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:201189-978940@events.unl.edu",
-      "source": "unl",
-      "title": "CAS Career Drop-ins",
-      "start": "2026-12-16T19:00:00+00:00",
-      "end": "2026-12-16T21:00:00+00:00",
-      "location": "Oldfather Hall Room 107, and online at Zoom (https://unl.zoom.us/my/casadvising)",
-      "org": "CAS Career Development",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/201189/",
-      "description": "Stop by to ask any of your career questions and receive resume support from a College of Arts & Sciences (CAS) Career Coach. Drop-ins are great for completing career coach meeting assignments, too. Sessions last 15-20 minutes. Drop-ins are every Wednesday and Thursday from 1-3p in 107 OLDH and on Zoom. If you would…",
-      "units": [
-        "casnr"
-      ],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:201450@events.unl.edu",
       "source": "unl",
@@ -185,6 +83,71 @@
         "2026-12-18T01:30:00+00:00",
         "2026-12-19T01:30:00+00:00",
         "2026-12-20T01:30:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204661-981917@events.unl.edu",
+      "source": "unl",
+      "title": "Finals Fuel",
+      "start": "2026-12-17T13:00:00+00:00",
+      "end": "2026-12-17T13:00:00+00:00",
+      "location": "City and East Campuses Room Nebraska Union Welcome Desk and the Nebraska East Union Starbucks",
+      "org": "Nebraska Unions",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/17/204661/",
+      "description": "Interim Chancellor Katherine Ankerson is providing free drip coffee from Starbucks in the Nebraska and Nebraska East unions during finals week, December 14-18. The coffee will be available at the Nebraska Union Welcome Desk and directly from the Nebraska East Union Starbucks.\n\nNebraska Union Welcome Desk\nDecember…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2026-12-18T13:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981569@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-17T14:00:00+00:00",
+      "end": "2026-12-18T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/17/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 13,
+      "other_dates": [
+        "2026-12-18T14:00:00+00:00",
+        "2026-12-19T14:00:00+00:00",
+        "2026-12-20T14:00:00+00:00",
+        "2026-12-21T14:00:00+00:00",
+        "2026-12-22T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978318@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-17T15:00:00+00:00",
+      "end": "2026-12-17T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/17/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-18T15:00:00+00:00",
+        "2026-12-19T15:00:00+00:00",
+        "2026-12-20T15:00:00+00:00",
+        "2026-12-21T15:00:00+00:00",
+        "2026-12-22T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -315,6 +278,26 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13034521",
+      "source": "engage",
+      "title": "winter break sunday meetings",
+      "start": "2026-12-20T18:00:00+00:00",
+      "end": "2026-12-21T00:00:00+00:00",
+      "location": "Avery 110",
+      "org": "Lincoln Fantasy And Science Fiction Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13034521",
+      "description": "Sunday meetings for club but in a different location due to the Union being closed for winter break.",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2026-12-27T18:00:00+00:00",
+        "2027-01-03T18:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -969,6 +952,23 @@
         "2027-01-16T01:30:00+00:00",
         "2027-01-17T01:30:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13024653",
+      "source": "engage",
+      "title": "Mortar Board Application Creative Project Drop-Off",
+      "start": "2027-01-15T13:45:00+00:00",
+      "end": "2027-01-15T23:00:00+00:00",
+      "location": "Nebraska Union (City Campus)",
+      "org": "Mortar Board",
+      "category": "GroupBusiness",
+      "url": "https://unl.campuslabs.com/engage/event/13024653",
+      "description": "Drop off for the creative project aspect of the 2027 Mortar Board Application.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
