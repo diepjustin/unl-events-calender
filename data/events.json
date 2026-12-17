@@ -1,176 +1,15 @@
 {
-  "generated_at": "2026-12-16T19:18:08.644567+00:00",
+  "generated_at": "2026-12-17T15:38:16.169922+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 573
+      "raw_count": 579
     },
     "engage": {
-      "raw_count": 31
+      "raw_count": 29
     }
   },
   "events": [
-    {
-      "id": "unl:201450@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Extension Regional Food System Initiative Speaker Series",
-      "start": "2026-12-16T20:00:00+00:00",
-      "end": "2026-12-16T21:00:00+00:00",
-      "location": "Zoom (https://unl.zoom.us/j/92673575909)",
-      "org": "Ben Jewell",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/201450/",
-      "description": "Nebraska Extension's Regional Food System Initiative (NERFSI) invites you to the 2026-2027 Food System Speaker Series! Please join us on the third Wednesday, September - May, from 2-3pm CST to learn about exciting research and education happening at the University of Nebraska and partner organizations making an impact…",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-01-20T20:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:192117@events.unl.edu",
-      "source": "unl",
-      "title": "International Student Graduation Reception",
-      "start": "2026-12-16T22:00:00+00:00",
-      "end": "2026-12-16T23:00:00+00:00",
-      "location": "Louise Pound Hall Room Atrium",
-      "org": "International Student & Scholar Office",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/192117/",
-      "description": "Join us as we celebrate the accomplishments of our graduating international students at the International Student Graduation Reception! This special event honors the hard work, resilience, and achievements of students from around the world who are completing their academic journey at our university.",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "engage:13010787",
-      "source": "engage",
-      "title": "wednesday meeting",
-      "start": "2026-12-17T01:00:00+00:00",
-      "end": "2026-12-17T03:00:00+00:00",
-      "location": "Nebraska Union",
-      "org": "Lincoln Fantasy And Science Fiction Club",
-      "category": "Social",
-      "url": "https://unl.campuslabs.com/engage/event/13010787",
-      "description": "general meeting for the LFSF to discuss club events and activities",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2027-01-07T01:00:00+00:00",
-        "2027-01-14T01:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199741@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-17T01:30:00+00:00",
-      "end": "2026-12-17T01:30:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/16/199741/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 4,
-      "other_dates": [
-        "2026-12-18T01:30:00+00:00",
-        "2026-12-19T01:30:00+00:00",
-        "2026-12-20T01:30:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204661-981917@events.unl.edu",
-      "source": "unl",
-      "title": "Finals Fuel",
-      "start": "2026-12-17T13:00:00+00:00",
-      "end": "2026-12-17T13:00:00+00:00",
-      "location": "City and East Campuses Room Nebraska Union Welcome Desk and the Nebraska East Union Starbucks",
-      "org": "Nebraska Unions",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/17/204661/",
-      "description": "Interim Chancellor Katherine Ankerson is providing free drip coffee from Starbucks in the Nebraska and Nebraska East unions during finals week, December 14-18. The coffee will be available at the Nebraska Union Welcome Desk and directly from the Nebraska East Union Starbucks.\n\nNebraska Union Welcome Desk\nDecember…",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2026-12-18T13:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981569@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-17T14:00:00+00:00",
-      "end": "2026-12-18T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/17/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 13,
-      "other_dates": [
-        "2026-12-18T14:00:00+00:00",
-        "2026-12-19T14:00:00+00:00",
-        "2026-12-20T14:00:00+00:00",
-        "2026-12-21T14:00:00+00:00",
-        "2026-12-22T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978318@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-17T15:00:00+00:00",
-      "end": "2026-12-17T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/17/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-18T15:00:00+00:00",
-        "2026-12-19T15:00:00+00:00",
-        "2026-12-20T15:00:00+00:00",
-        "2026-12-21T15:00:00+00:00",
-        "2026-12-22T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "engage:12987077",
-      "source": "engage",
-      "title": "Training Seminar",
-      "start": "2026-12-17T15:00:00+00:00",
-      "end": "2026-12-17T22:00:00+00:00",
-      "location": "Regency Suite B",
-      "org": "Navigators, The",
-      "category": "Spirituality",
-      "url": "https://unl.campuslabs.com/engage/event/12987077",
-      "description": "A guest speaker will come and speak to any members of the RSO that choose to come about the Old Testament of the Bible",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2026-12-18T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "engage:12577894",
       "source": "engage",
@@ -208,6 +47,26 @@
       "noise_reason": null
     },
     {
+      "id": "unl:199745@events.unl.edu",
+      "source": "unl",
+      "title": "Mamma Mia!",
+      "start": "2026-12-18T01:30:00+00:00",
+      "end": "2026-12-18T01:30:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/17/199745/",
+      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2026-12-19T01:30:00+00:00",
+        "2026-12-20T01:30:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:201989-980464@events.unl.edu",
       "source": "unl",
       "title": "Football Pick 'Em",
@@ -225,6 +84,86 @@
         "2027-01-01T06:05:00+00:00",
         "2027-01-08T06:05:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204661-981918@events.unl.edu",
+      "source": "unl",
+      "title": "Finals Fuel",
+      "start": "2026-12-18T13:00:00+00:00",
+      "end": "2026-12-18T13:00:00+00:00",
+      "location": "City and East Campuses Room Nebraska Union Welcome Desk and the Nebraska East Union Starbucks",
+      "org": "Nebraska Unions",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/18/204661/",
+      "description": "Interim Chancellor Katherine Ankerson is providing free drip coffee from Starbucks in the Nebraska and Nebraska East unions during finals week, December 14-18. The coffee will be available at the Nebraska Union Welcome Desk and directly from the Nebraska East Union Starbucks.\n\nNebraska Union Welcome Desk\nDecember…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981570@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-18T14:00:00+00:00",
+      "end": "2026-12-19T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/18/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 12,
+      "other_dates": [
+        "2026-12-19T14:00:00+00:00",
+        "2026-12-20T14:00:00+00:00",
+        "2026-12-21T14:00:00+00:00",
+        "2026-12-22T14:00:00+00:00",
+        "2026-12-23T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978319@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-18T15:00:00+00:00",
+      "end": "2026-12-18T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/18/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-19T15:00:00+00:00",
+        "2026-12-20T15:00:00+00:00",
+        "2026-12-21T15:00:00+00:00",
+        "2026-12-22T15:00:00+00:00",
+        "2026-12-23T15:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12987078",
+      "source": "engage",
+      "title": "Training Seminar",
+      "start": "2026-12-18T15:00:00+00:00",
+      "end": "2026-12-18T22:00:00+00:00",
+      "location": "Regency Suite B",
+      "org": "Navigators, The",
+      "category": "Spirituality",
+      "url": "https://unl.campuslabs.com/engage/event/12987078",
+      "description": "A guest speaker will come and speak to any members of the RSO that choose to come about the Old Testament of the Bible",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -428,6 +367,25 @@
       "occurrence_count": 2,
       "other_dates": [
         "2027-01-07T15:45:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13010788",
+      "source": "engage",
+      "title": "wednesday meeting",
+      "start": "2027-01-07T01:00:00+00:00",
+      "end": "2027-01-07T03:00:00+00:00",
+      "location": "Nebraska Union",
+      "org": "Lincoln Fantasy And Science Fiction Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13010788",
+      "description": "general meeting for the LFSF to discuss club events and activities",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-14T01:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -1065,6 +1023,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204815@events.unl.edu",
+      "source": "unl",
+      "title": "The Eastern Nebraska Corn and Soybean Expo",
+      "start": "2027-01-19T14:30:00+00:00",
+      "end": "2027-01-19T20:30:00+00:00",
+      "location": "Christensen Field Main Arena Room",
+      "org": "Aaron Nygren",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/19/204815/",
+      "description": "We are into our 4th year of combining the Fremont Corn Expo and the Nebraska Soybean Day & Machinery Expo into one expo...the Eastern Nebraska Corn and Soybean Expo. The expo will focus on both crops and will rotate between Saunders and Dodge County locations each year.\nThe 2027 expo will take place on Tuesday,…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204591@events.unl.edu",
       "source": "unl",
       "title": "Proving Family Lore",
@@ -1109,6 +1084,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/01/19/204768/",
       "description": "For the their annual National Day of Racial Healing Program, the University Libraries have invited Dr. Donna Doan Anderson, assistant professor of History at UNL to give a powerful and insightful talk about intersections of anti-Asian hate and anti-Blackness and moving forward in solidarity for racial healing and…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:201451@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Extension Regional Food System Initiative Speaker Series",
+      "start": "2027-01-20T20:00:00+00:00",
+      "end": "2027-01-20T21:00:00+00:00",
+      "location": "Zoom (https://unl.zoom.us/j/92673575909)",
+      "org": "Ben Jewell",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/20/201451/",
+      "description": "Nebraska Extension's Regional Food System Initiative (NERFSI) invites you to the 2026-2027 Food System Speaker Series! Please join us on the third Wednesday, September - May, from 2-3pm CST to learn about exciting research and education happening at the University of Nebraska and partner organizations making an impact…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -1226,6 +1218,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/01/25/202739/",
       "description": "Community-engaged scholars often pursue their work with commitments to relationship building, responsiveness to community priorities, reciprocity, and meaningful community impact. At the same time, universities operate within systems that emphasize individual initiative, productivity, efficiency, and metrics that…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204817@events.unl.edu",
+      "source": "unl",
+      "title": "Book Review Workshop",
+      "start": "2027-01-25T21:30:00+00:00",
+      "end": "2027-01-25T22:20:00+00:00",
+      "location": "Center for Great Plains Studies Room 6th Floor",
+      "org": "Dominique Ellis",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/25/204817/",
+      "description": "In this workshop hosted by the Center for Great Plains Studies, learn tips for crafting robust academic journal book reviews with time to customize according to your discipline/area of expertise. \n\nOpen to all UNL graduate students and led by \"Great Plains Quarterly\" and \"Great Plains Research book review editor Dr.…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -1622,6 +1631,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204806@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Soils School",
+      "start": "2027-02-02T14:30:00+00:00",
+      "end": "2027-02-02T22:35:00+00:00",
+      "location": "Wick Alumni Center Room Great Hall",
+      "org": "Javed Iqbal",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/02/204806/",
+      "description": "The 2027 Soils School is a two-day educational program focused on advanced soil, water and nutrient management. University of Nebraska experts will lead 14 sessions covering nitrogen management, fertilizer efficiency, conservation practices, soil fertility, nutrient availability and soil health.\n\nCertified Crop…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:202057@events.unl.edu",
       "source": "unl",
       "title": "Initial Pesticide Training - Grand Island",
@@ -1711,6 +1737,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/02/204404/",
       "description": "Have you been climbing for a bit and looking to take your experience to the next level? Learn to lead climb in the Climbing Center.\n\nClass Objectives:\n\n* Build stronger body awareness\n\n* Comfort in appropriately identifying hazards associated with lead climbing and ways to minimize their potential\n\n* Competently…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204807@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Soils School",
+      "start": "2027-02-03T14:00:00+00:00",
+      "end": "2027-02-03T21:45:00+00:00",
+      "location": "",
+      "org": "Javed Iqbal",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/03/204807/",
+      "description": "The 2027 Soils School is a two-day educational program focused on advanced soil, water and nutrient management. University of Nebraska experts will lead 14 sessions covering nitrogen management, fertilizer efficiency, conservation practices, soil fertility, nutrient availability and soil health.\n\nCertified Crop…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -1857,6 +1900,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/04/199760/",
       "description": "Bizet's Carmen has seen countless interpretations over the past 150 years, but never one like this. Acclaimed choreographer Gustavo Ramrez Sansano brings this full-length ballet to the stage, inspired by tauromaquia - the art of bullfighting - breathing a modern life into this legendary character. Highly original and…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204809@events.unl.edu",
+      "source": "unl",
+      "title": "URAF Flash Workshop: Getting the Most Out of College",
+      "start": "2027-02-05T22:00:00+00:00",
+      "end": "2027-02-05T22:30:00+00:00",
+      "location": "Nebraska Union Room Chimney Rock",
+      "org": "Kylie Arroyo",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/05/204809/",
+      "description": "Join Kylie Arroyo and the URAF office for a 30-minute flash workshop on maximizing your collegiate experience to serve your future goals. Whether you are interested in applying to graduate or professional school, a prestigious fellowship/internship, or want to make yourself a stand-out job applicant, this workshop is…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -2181,6 +2241,25 @@
       "url": "http://events.unl.edu/2027/02/12/199762/",
       "description": "Featured at almost every major music festival including Coachella, Bonnaroo, Lollapalooza, and Newport Jazz, Trombone Shorty regularly headlines the New Orleans Jazz Festival and makes his debut Lied Center performance this season! A powerhouse entertainer, he has toured with everyone from Maroon 5 to the Red Hot…",
       "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204814@events.unl.edu",
+      "source": "unl",
+      "title": "Cabela's Apprenticeship Application Deadline",
+      "start": "2027-02-13T05:45:00+00:00",
+      "end": "2027-02-13T05:45:00+00:00",
+      "location": "",
+      "org": "Rene Martin",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/12/204814/",
+      "description": "Our Cabela's Apprenticeship Program is an opportunity for students to gain experience doing research that addresses real issues centered around:\n\n recruiting and maintaining participants in outdoor activities\n managing fish and wildlife and creating their habitat\n protecting threatened and endangered species\n…",
+      "units": [
+        "casnr"
+      ],
       "occurrence_count": 1,
       "other_dates": [],
       "noise_penalty": 0,
