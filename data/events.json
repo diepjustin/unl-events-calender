@@ -1,172 +1,15 @@
 {
-  "generated_at": "2026-12-17T15:38:16.169922+00:00",
+  "generated_at": "2026-12-18T15:37:08.195617+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 579
+      "raw_count": 619
     },
     "engage": {
-      "raw_count": 29
+      "raw_count": 26
     }
   },
   "events": [
-    {
-      "id": "engage:12577894",
-      "source": "engage",
-      "title": "General Meeting",
-      "start": "2026-12-18T00:00:00+00:00",
-      "end": "2026-12-18T02:00:00+00:00",
-      "location": "UNL College of Business",
-      "org": "Alpha Kappa Psi - Professional Business Fraternity",
-      "category": "GroupBusiness",
-      "url": "https://unl.campuslabs.com/engage/event/12577894",
-      "description": "AKPsi General Meeting",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "engage:13024138",
-      "source": "engage",
-      "title": "Creative night/Khaos gaming",
-      "start": "2026-12-18T01:00:00+00:00",
-      "end": "2026-12-18T04:00:00+00:00",
-      "location": "Avery 110",
-      "org": "Lincoln Fantasy And Science Fiction Club",
-      "category": "Social",
-      "url": "https://unl.campuslabs.com/engage/event/13024138",
-      "description": "Khaos gaming: a meeting where members can play and try new ttrpg systems Creative night: Creative night is to work on creative projects together",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-01-15T01:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199745@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-18T01:30:00+00:00",
-      "end": "2026-12-18T01:30:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/17/199745/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2026-12-19T01:30:00+00:00",
-        "2026-12-20T01:30:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:201989-980464@events.unl.edu",
-      "source": "unl",
-      "title": "Football Pick 'Em",
-      "start": "2026-12-18T06:05:00+00:00",
-      "end": "2026-12-19T01:00:00+00:00",
-      "location": "",
-      "org": "Aaron Dueker",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/18/201989/",
-      "description": "FREE ENTRY and a new pool every week! Sign up on IM Leagues and see if you can correctly predict the winner of each selected matchup. \nEntry Fee: FREE\n\nPlay Begins: Saturday, August 29\n\nLeagues: Open",
-      "units": [],
-      "occurrence_count": 4,
-      "other_dates": [
-        "2026-12-25T06:05:00+00:00",
-        "2027-01-01T06:05:00+00:00",
-        "2027-01-08T06:05:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204661-981918@events.unl.edu",
-      "source": "unl",
-      "title": "Finals Fuel",
-      "start": "2026-12-18T13:00:00+00:00",
-      "end": "2026-12-18T13:00:00+00:00",
-      "location": "City and East Campuses Room Nebraska Union Welcome Desk and the Nebraska East Union Starbucks",
-      "org": "Nebraska Unions",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/18/204661/",
-      "description": "Interim Chancellor Katherine Ankerson is providing free drip coffee from Starbucks in the Nebraska and Nebraska East unions during finals week, December 14-18. The coffee will be available at the Nebraska Union Welcome Desk and directly from the Nebraska East Union Starbucks.\n\nNebraska Union Welcome Desk\nDecember…",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981570@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-18T14:00:00+00:00",
-      "end": "2026-12-19T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/18/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 12,
-      "other_dates": [
-        "2026-12-19T14:00:00+00:00",
-        "2026-12-20T14:00:00+00:00",
-        "2026-12-21T14:00:00+00:00",
-        "2026-12-22T14:00:00+00:00",
-        "2026-12-23T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978319@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-18T15:00:00+00:00",
-      "end": "2026-12-18T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/18/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-19T15:00:00+00:00",
-        "2026-12-20T15:00:00+00:00",
-        "2026-12-21T15:00:00+00:00",
-        "2026-12-22T15:00:00+00:00",
-        "2026-12-23T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "engage:12987078",
-      "source": "engage",
-      "title": "Training Seminar",
-      "start": "2026-12-18T15:00:00+00:00",
-      "end": "2026-12-18T22:00:00+00:00",
-      "location": "Regency Suite B",
-      "org": "Navigators, The",
-      "category": "Spirituality",
-      "url": "https://unl.campuslabs.com/engage/event/12987078",
-      "description": "A guest speaker will come and speak to any members of the RSO that choose to come about the Old Testament of the Bible",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:203256-981291@events.unl.edu",
       "source": "unl",
@@ -200,6 +43,71 @@
       ],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199748@events.unl.edu",
+      "source": "unl",
+      "title": "Mamma Mia!",
+      "start": "2026-12-19T01:30:00+00:00",
+      "end": "2026-12-19T01:30:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/18/199748/",
+      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2026-12-20T01:30:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981571@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-19T14:00:00+00:00",
+      "end": "2026-12-20T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/19/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 11,
+      "other_dates": [
+        "2026-12-20T14:00:00+00:00",
+        "2026-12-21T14:00:00+00:00",
+        "2026-12-22T14:00:00+00:00",
+        "2026-12-23T14:00:00+00:00",
+        "2026-12-24T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978320@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-19T15:00:00+00:00",
+      "end": "2026-12-19T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/19/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-20T15:00:00+00:00",
+        "2026-12-21T15:00:00+00:00",
+        "2026-12-22T15:00:00+00:00",
+        "2026-12-23T15:00:00+00:00",
+        "2026-12-24T15:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -286,7 +194,7 @@
       "url": "http://events.unl.edu/2026/12/21/202858/",
       "description": "Monday nights just got smarter!\n\nJoin us at Barred Owl every Monday at 7 p.m. for weekly trivia! Gather your smartest friends, build your team of up to 6 people, and put your knowledge to the test.\n* Prizes for the winning teams\n* Teams of up to 6\n* One phone per team\n* Every Monday at 7 p.m.\n\nGrab your crew and make…",
       "units": [],
-      "occurrence_count": 8,
+      "occurrence_count": 9,
       "other_dates": [
         "2026-12-29T01:00:00+00:00",
         "2027-01-05T01:00:00+00:00",
@@ -294,6 +202,46 @@
         "2027-01-19T01:00:00+00:00",
         "2027-01-26T01:00:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982540@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2026-12-23T14:00:00+00:00",
+      "end": "2026-12-23T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/23/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 12,
+      "other_dates": [
+        "2026-12-24T14:00:00+00:00",
+        "2026-12-25T14:00:00+00:00",
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204820@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Innovation Studio Reduced Hours",
+      "start": "2026-12-23T18:00:00+00:00",
+      "end": "2026-12-23T22:00:00+00:00",
+      "location": "Nebraska Innovation Studio Room",
+      "org": "Nebraska Innovation Studio",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/23/204820/",
+      "description": "Nebraska Innovation Studio will be open today from 12:00 - 4:00 p.m.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -311,6 +259,47 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204822@events.unl.edu",
+      "source": "unl",
+      "title": "The Mill Coffee and Bistro Closed",
+      "start": "2026-12-24T13:00:00+00:00",
+      "end": "2026-12-25T00:00:00+00:00",
+      "location": "The Mill Coffee & Bistro Room",
+      "org": "The Mill Coffee & Bistro",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/24/204822/",
+      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
+      "units": [],
+      "occurrence_count": 4,
+      "other_dates": [
+        "2026-12-25T13:00:00+00:00",
+        "2026-12-31T13:00:00+00:00",
+        "2027-01-01T13:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:201989-980466@events.unl.edu",
+      "source": "unl",
+      "title": "Football Pick 'Em",
+      "start": "2026-12-25T06:05:00+00:00",
+      "end": "2026-12-26T01:00:00+00:00",
+      "location": "",
+      "org": "Aaron Dueker",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/25/201989/",
+      "description": "FREE ENTRY and a new pool every week! Sign up on IM Leagues and see if you can correctly predict the winner of each selected matchup. \nEntry Fee: FREE\n\nPlay Begins: Saturday, August 29\n\nLeagues: Open",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2027-01-01T06:05:00+00:00",
+        "2027-01-08T06:05:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -387,6 +376,25 @@
       "other_dates": [
         "2027-01-14T01:00:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204842@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Nebraska Crop Production Cost Estimates and Planning Tools",
+      "start": "2027-01-07T18:00:00+00:00",
+      "end": "2027-01-07T19:00:00+00:00",
+      "location": "Zoom - Register Here (https://unl.zoom.us/webinar/register/WN_QdGVG9QlQR-sbWI-Vxrvpw#/registration)",
+      "org": "Center for Ag Profitability",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/07/204842/",
+      "description": "During this CAP webinar, an overview of the 2027 Nebraska Crop Budgets and current cost of production estimates will be provided. We'll look at the key input cost figures used in the 2027 budgets, along with changes or trends over the last several years. With the 2027 Nebraska Crop Budgets available to download into…",
+      "units": [
+        "agecon"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -790,6 +798,26 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204831@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Beef Update and Private Pesticide Applicator Training",
+      "start": "2027-01-14T16:00:00+00:00",
+      "end": "2027-01-14T20:00:00+00:00",
+      "location": "Mid-Plains Community College Room",
+      "org": "Nebraska Extension",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/14/204831/",
+      "description": "Nebraska Extension's 2027 Beef Update meetings will offer private pesticide applicator training alongside research-based presentations on beef production, rangeland management, genetics and pest management. Topics and presenters vary by location.\n\nPrivate pesticide applicator training is $70. Lunch will be provided,…",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2027-01-21T16:00:00+00:00",
+        "2027-02-05T16:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204696@events.unl.edu",
       "source": "unl",
       "title": "PlantNebraska Plant Talk: The GreatPlants of 2027",
@@ -887,6 +915,23 @@
       "category": "ThoughtfulLearning",
       "url": "https://unl.campuslabs.com/engage/event/12986818",
       "description": "SustainUNL holds weekly meetings every Thursday from 7-8 PM in the Nebraska Union. We use this time to organize community volunteering and activism as well as to facilitate conversations about sustainability and how we can be eco-friendly in our own lives. Everyone is welcome to attend--we love to see new faces!",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13024139",
+      "source": "engage",
+      "title": "Creative night/Khaos gaming",
+      "start": "2027-01-15T01:00:00+00:00",
+      "end": "2027-01-15T04:00:00+00:00",
+      "location": "Avery 110",
+      "org": "Lincoln Fantasy And Science Fiction Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13024139",
+      "description": "Khaos gaming: a meeting where members can play and try new ttrpg systems Creative night: Creative night is to work on creative projects together",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -1083,10 +1128,29 @@
       "org": "Jannah Vanie",
       "category": null,
       "url": "http://events.unl.edu/2027/01/19/204768/",
-      "description": "For the their annual National Day of Racial Healing Program, the University Libraries have invited Dr. Donna Doan Anderson, assistant professor of History at UNL to give a powerful and insightful talk about intersections of anti-Asian hate and anti-Blackness and moving forward in solidarity for racial healing and…",
+      "description": "For their annual National Day of Racial Healing Program, the University Libraries have invited Dr. Donna Doan Anderson, assistant professor of History at UNL to give a powerful and insightful talk about intersections of anti-Asian hate and anti-Blackness and moving forward in solidarity for racial healing and racial…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204855@events.unl.edu",
+      "source": "unl",
+      "title": "Prevent Suicide Open Training",
+      "start": "2027-01-19T22:00:00+00:00",
+      "end": "2027-01-19T23:00:00+00:00",
+      "location": "Nebraska Union Room Four Winds/213",
+      "org": "Counseling and Psychological Services (CAPS)",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/19/204855/",
+      "description": "PREVENT SUICIDE is a free 60-minute in-person training for University of Nebraska-Lincoln students, faculty and staff.\n\nAnyone can help. Know the risk factors and warning signs. Learn how to intervene. \n\nDuring the in-person session, you will:\n* Increase Your Knowledge: learn the warning signs associated with…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-11T22:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1104,6 +1168,42 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204841@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Water Center Spring Seminar Series - Crystal Powers and Aaron Young",
+      "start": "2027-01-20T21:30:00+00:00",
+      "end": "2027-01-20T22:30:00+00:00",
+      "location": "Hardin Hall Room 901",
+      "org": "Ann Briggs",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/20/204841/",
+      "description": "On January 20, Crystal Powers from the Nebraska Water Center and Aaron Young from the Conservation and Survey Division will share an overview of Nebraska's water.\n\nThe Nebraska Water Center (NWC), in partnership with the University of Nebraska-Lincoln's School of Natural Resources, will hold its Spring Water Seminar…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204849@events.unl.edu",
+      "source": "unl",
+      "title": "Prevent Suicide Open Training",
+      "start": "2027-01-21T00:00:00+00:00",
+      "end": "2027-01-21T01:00:00+00:00",
+      "location": "Nebraska East Union Room Legacy A",
+      "org": "Counseling and Psychological Services (CAPS)",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/20/204849/",
+      "description": "PREVENT SUICIDE is a free 60-minute in-person training for University of Nebraska-Lincoln students, faculty and staff.\n\nAnyone can help. Know the risk factors and warning signs. Learn how to intervene. \n\nDuring the in-person session, you will:\n* Increase Your Knowledge: learn the warning signs associated with…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-10T00:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1129,6 +1229,25 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204834@events.unl.edu",
+      "source": "unl",
+      "title": "Before You Bid: Estimating a Bull's Value with the Bull Value Cow-Q-Lator",
+      "start": "2027-01-21T18:00:00+00:00",
+      "end": "2027-01-21T19:00:00+00:00",
+      "location": "Zoom - Register Here (https://unl.zoom.us/webinar/register/WN_fKEp_g_EQ3OhSlIz9dtP8A#/registration)",
+      "org": "Center for Ag Profitability",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/21/204834/",
+      "description": "This webinar will walk through how to use the University of Nebraska-Lincoln's Bull Value Cow-Q-Lator Excel tool to put real numbers behind bull-buying decisions. Participants will see how to combine purchase price, expected calf performance, and herd genetics to estimate the economic value of individual bulls. The…",
+      "units": [
+        "agecon"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204698@events.unl.edu",
       "source": "unl",
       "title": "PlantNebraska Plant Talk: Beyond Blooms - Creating Year-Round Habitat for Pollinators",
@@ -1142,6 +1261,25 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204850@events.unl.edu",
+      "source": "unl",
+      "title": "Prevent Suicide Open Training",
+      "start": "2027-01-21T19:00:00+00:00",
+      "end": "2027-01-21T20:00:00+00:00",
+      "location": "Nebraska East Union Room Legacy A",
+      "org": "Counseling and Psychological Services (CAPS)",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/21/204850/",
+      "description": "PREVENT SUICIDE is a free 60-minute in-person training for University of Nebraska-Lincoln students, faculty and staff.\n\nAnyone can help. Know the risk factors and warning signs. Learn how to intervene. \n\nDuring the in-person session, you will:\n* Increase Your Knowledge: learn the warning signs associated with…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-10T19:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1271,6 +1409,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/01/26/203697/",
       "description": "Unlock the key to easy and effective staff performance evaluations! Learn how to prepare thoroughly, assess performance objectively, and structure conversations that inspire and empower your team. Our session will equip you with strategies to navigate difficult conversations, address challenges with confidence, and…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204845@events.unl.edu",
+      "source": "unl",
+      "title": "Housing Abroad Presentation",
+      "start": "2027-01-26T22:00:00+00:00",
+      "end": "2027-01-26T23:00:00+00:00",
+      "location": "",
+      "org": "Global Experiences",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/26/204845/",
+      "description": "Learn more about the different styles of housing!",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -1614,6 +1769,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204844@events.unl.edu",
+      "source": "unl",
+      "title": "2026 TAPS Awards Banquet",
+      "start": "2027-01-30T23:00:00+00:00",
+      "end": "2027-01-30T23:00:00+00:00",
+      "location": "Younes South Conference Center Room",
+      "org": "UNL TAPS",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/30/204844/",
+      "description": "Join the University of Nebraska-Lincoln's Testing Ag Performance Solutions (TAPS) program in celebrating its 10th anniversary and recognizing the top performers of the 2026 farm management competitions. The annual awards banquet will bring together producers, researchers and industry partners to reflect on a decade of…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204454@events.unl.edu",
       "source": "unl",
       "title": "Curated Chapters Book Club",
@@ -1771,6 +1943,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/03/202658/",
       "description": "Providing UNL students with free and discreet access to basic clothing items and accessories.\n\nItems available at Husker Closet Pop-Up:\n* Everyday basics and trendy clothing for ages 18-25 years, in adult sizes\n* Pants: jeans, leggings, joggers, shorts\n* Tops: t-shirts, blouses, button-up shirts, \n* Sweaters, hoodies,…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204835@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Water Center Spring Seminar Series - Sharon Megdal",
+      "start": "2027-02-03T21:30:00+00:00",
+      "end": "2027-02-03T22:30:00+00:00",
+      "location": "Hardin Hall Room 901",
+      "org": "Ann Briggs",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/03/204835/",
+      "description": "On February 3, Sharon Megdal from the University of Arizona Water Resources Research Center will discuss Arizona's agriculture and groundwater.\n\nThe Nebraska Water Center (NWC), in partnership with the University of Nebraska-Lincoln's School of Natural Resources, will hold its Spring Water Seminar Series again in…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -2053,6 +2242,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204861@events.unl.edu",
+      "source": "unl",
+      "title": "Big Red Pawp Up",
+      "start": "2027-02-10T18:00:00+00:00",
+      "end": "2027-02-10T19:30:00+00:00",
+      "location": "Love Library South Room Peterson Room (221)",
+      "org": "Counseling and Psychological Services (CAPS)",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/10/204861/",
+      "description": "Pet a dog and de-stress. Certified therapy dog teams visit for students, faculty, and staff.\n\nBig Red Pawp Ups are organized by the Counseling and Psychological Services (CAPS), University Libraries, and Department of Entomology in compliance with the University Policy on the Use of Animals.\n\nA special thank you to…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:202796@events.unl.edu",
       "source": "unl",
       "title": "Lunch and Learn with Lincoln Convention and Visitors Bureau",
@@ -2257,6 +2463,42 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/12/204814/",
       "description": "Our Cabela's Apprenticeship Program is an opportunity for students to gain experience doing research that addresses real issues centered around:\n\n recruiting and maintaining participants in outdoor activities\n managing fish and wildlife and creating their habitat\n protecting threatened and endangered species\n…",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202021@events.unl.edu",
+      "source": "unl",
+      "title": "Peace Corps Prep Application Deadline",
+      "start": "2027-02-16T05:55:00+00:00",
+      "end": "2027-02-16T05:55:00+00:00",
+      "location": "",
+      "org": "Global Experiences Office",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/15/202021/",
+      "description": "Integrating UNL coursework, hands-on experience, and professional development, Nebraska's Peace Corps Prep program prepares undergraduates for volunteer service globally, potentially with the Peace Corps, by building the following four core competencies:\n1) Sector-specific skills (in Education, Health, Environment,…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202091@events.unl.edu",
+      "source": "unl",
+      "title": "Recertification Pesticide Training - North Platte",
+      "start": "2027-02-16T14:30:00+00:00",
+      "end": "2027-02-16T23:00:00+00:00",
+      "location": "West Central Research and Extension Center Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/16/202091/",
+      "description": "Training for commercial/noncommercial applicators for license renewal.",
       "units": [
         "casnr"
       ],
