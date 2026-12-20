@@ -1,95 +1,15 @@
 {
-  "generated_at": "2026-12-19T14:52:42.093842+00:00",
+  "generated_at": "2026-12-20T15:04:16.512416+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 630
+      "raw_count": 625
     },
     "engage": {
-      "raw_count": 28
+      "raw_count": 29
     }
   },
   "events": [
-    {
-      "id": "unl:200835-978320@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-19T15:00:00+00:00",
-      "end": "2026-12-19T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/19/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-20T15:00:00+00:00",
-        "2026-12-21T15:00:00+00:00",
-        "2026-12-22T15:00:00+00:00",
-        "2026-12-23T15:00:00+00:00",
-        "2026-12-24T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199751@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-19T20:00:00+00:00",
-      "end": "2026-12-19T20:00:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/19/199751/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199752@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-20T01:30:00+00:00",
-      "end": "2026-12-20T01:30:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/19/199752/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981572@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-20T14:00:00+00:00",
-      "end": "2026-12-21T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/20/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 10,
-      "other_dates": [
-        "2026-12-21T14:00:00+00:00",
-        "2026-12-22T14:00:00+00:00",
-        "2026-12-23T14:00:00+00:00",
-        "2026-12-24T14:00:00+00:00",
-        "2026-12-25T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "engage:13034521",
       "source": "engage",
@@ -141,6 +61,52 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981573@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-21T14:00:00+00:00",
+      "end": "2026-12-22T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/21/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 9,
+      "other_dates": [
+        "2026-12-22T14:00:00+00:00",
+        "2026-12-23T14:00:00+00:00",
+        "2026-12-24T14:00:00+00:00",
+        "2026-12-25T14:00:00+00:00",
+        "2026-12-26T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978322@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-21T15:00:00+00:00",
+      "end": "2026-12-21T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/21/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-22T15:00:00+00:00",
+        "2026-12-23T15:00:00+00:00",
+        "2026-12-24T15:00:00+00:00",
+        "2026-12-25T15:00:00+00:00",
+        "2026-12-26T15:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -588,12 +554,13 @@
       "url": "http://events.unl.edu/2027/01/13/204687/",
       "description": "To schedule an appointment with the financial consultant while they are on campus, go to https://shared.tiaa.org/public/publictools/events/meetingatworkplace?employerId=1-AC9T-209.\n\nDuring your consultation, you will be able to:\n*Ask questions about saving for retirement and other goals\n*Evaluate investment choices…",
       "units": [],
-      "occurrence_count": 5,
+      "occurrence_count": 6,
       "other_dates": [
         "2027-01-14T14:00:00+00:00",
         "2027-02-02T14:00:00+00:00",
         "2027-02-03T14:00:00+00:00",
-        "2027-02-17T14:00:00+00:00"
+        "2027-02-17T14:00:00+00:00",
+        "2027-02-18T14:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -684,12 +651,13 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 5,
+      "occurrence_count": 6,
       "other_dates": [
         "2027-01-21T00:30:00+00:00",
         "2027-01-28T00:30:00+00:00",
         "2027-02-04T00:30:00+00:00",
-        "2027-02-11T00:30:00+00:00"
+        "2027-02-11T00:30:00+00:00",
+        "2027-02-18T00:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -1123,6 +1091,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:12935318",
+      "source": "engage",
+      "title": "UPC Nebraska Spring 2027 Poster Sale with Poster Invasion",
+      "start": "2027-01-19T15:00:00+00:00",
+      "end": "2027-01-22T23:00:00+00:00",
+      "location": "Nebraska Union \"The Crib\"",
+      "org": "University Program Council",
+      "category": "Fundraising",
+      "url": "https://unl.campuslabs.com/engage/event/12935318",
+      "description": "Browse, enjoy, and purchase from hundreds and hundreds of different prints to decorate your residence hall room, apartment, chapter house, or office. Choose from a wide selection of smash-hit classic posters of famous art and images to fresh-off-the-press artist prints, and so much more. Studies have shown that a…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204591@events.unl.edu",
       "source": "unl",
       "title": "Proving Family Lore",
@@ -1204,8 +1189,10 @@
       "url": "http://events.unl.edu/2027/01/20/201451/",
       "description": "Nebraska Extension's Regional Food System Initiative (NERFSI) invites you to the 2026-2027 Food System Speaker Series! Please join us on the third Wednesday, September - May, from 2-3pm CST to learn about exciting research and education happening at the University of Nebraska and partner organizations making an impact…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-17T20:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1982,8 +1969,10 @@
       "url": "http://events.unl.edu/2027/02/02/204404/",
       "description": "Have you been climbing for a bit and looking to take your experience to the next level? Learn to lead climb in the Climbing Center.\n\nClass Objectives:\n\n* Build stronger body awareness\n\n* Comfort in appropriately identifying hazards associated with lead climbing and ways to minimize their potential\n\n* Competently…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-17T23:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2675,6 +2664,94 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/16/199763/",
       "description": "\"Indeed, if there is such a thing as perfection in music, KOD comes as near to it as any group in the world.\" - The Boston Globe \n\nFor the first time in 25 years, the internationally acclaimed taiko sensation Kod returns to the Lied Center! With a breathtaking exploration of rhythm, movement, and light, Kod combines…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203699@events.unl.edu",
+      "source": "unl",
+      "title": "NSPIRE: Easy and Effective Performance Evaluations",
+      "start": "2027-02-17T15:00:00+00:00",
+      "end": "2027-02-17T16:30:00+00:00",
+      "location": "Nebraska Union Room Heritage Room",
+      "org": "Organizational Development and Training",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/17/203699/",
+      "description": "Unlock the key to easy and effective staff performance evaluations! Learn how to prepare thoroughly, assess performance objectively, and structure conversations that inspire and empower your team. Our session will equip you with strategies to navigate difficult conversations, address challenges with confidence, and…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200361@events.unl.edu",
+      "source": "unl",
+      "title": "Hyde Lecture - Illya Azaroff",
+      "start": "2027-02-17T22:00:00+00:00",
+      "end": "2027-02-17T23:00:00+00:00",
+      "location": "Architecture Hall West Room Room 127",
+      "org": "Kerry McCullough Vondrak",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/17/200361/",
+      "description": "The Hyde Lecture Series is a long-standing endowed program within UNL's College of Architecture. Each year the College hosts experts in the disciplines of Architecture, Interior Design, Landscape Architecture and Planning that enrich the ongoing dialog around agendas which are paramount to the professions and our…",
+      "units": [
+        "casnr",
+        "architecture"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199764@events.unl.edu",
+      "source": "unl",
+      "title": "Orpheus Chamber Orchestra",
+      "start": "2027-02-18T01:30:00+00:00",
+      "end": "2027-02-18T01:30:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/17/199764/",
+      "description": "GRAMMY(R) award-winning Orpheus Chamber Orchestra returns to the Lied with British virtuoso pianist Isata Kanneh-Mason for an evening of elegance and vitality. The program pairs classical favorites by Mozart and Haydn with selections from Handel's Water Music Suite and a newly commissioned work by Katie Jenkins,…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204563@events.unl.edu",
+      "source": "unl",
+      "title": "Central Nebraska Soil Health Conference",
+      "start": "2027-02-18T15:00:00+00:00",
+      "end": "2027-02-18T22:00:00+00:00",
+      "location": "West Central Research, Extension & Extension Center Room",
+      "org": "Katja Koehler-Cole",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/204563/",
+      "description": "Join us at the 2027 Central Nebraska Soil Health Conference to explore soil health and conservation.\n\nConference topics may include irrigation and water conservation, nitrogen use efficiency, biochar, 2027 weather predictions, grazing cover crops, regenerative practices that reduce input costs, and the new ONE RED…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200353-977823@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Women in Agriculture Conference",
+      "start": "2027-02-18T15:00:00+00:00",
+      "end": "2027-02-18T15:00:00+00:00",
+      "location": "Younes Conference Center South Room",
+      "org": "Nebraska Women in Agriculture",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/200353/",
+      "description": "The Nebraska Women in Agriculture Conference is an annual two-day event event that brings together people involved in Nebraska's agricultural industry to learn, connect, and strengthen their operations. Through workshops and presentations, participants gain tools to manage risk, improve farm and ranch businesses, and…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
