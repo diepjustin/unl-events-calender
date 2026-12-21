@@ -1,115 +1,15 @@
 {
-  "generated_at": "2026-12-20T15:04:16.512416+00:00",
+  "generated_at": "2026-12-21T18:39:11.117381+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 625
+      "raw_count": 632
     },
     "engage": {
-      "raw_count": 29
+      "raw_count": 38
     }
   },
   "events": [
-    {
-      "id": "engage:13034521",
-      "source": "engage",
-      "title": "winter break sunday meetings",
-      "start": "2026-12-20T18:00:00+00:00",
-      "end": "2026-12-21T00:00:00+00:00",
-      "location": "Avery 110",
-      "org": "Lincoln Fantasy And Science Fiction Club",
-      "category": "Social",
-      "url": "https://unl.campuslabs.com/engage/event/13034521",
-      "description": "Sunday meetings for club but in a different location due to the Union being closed for winter break.",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2026-12-27T18:00:00+00:00",
-        "2027-01-03T18:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199753@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-20T19:30:00+00:00",
-      "end": "2026-12-20T19:30:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/20/199753/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:199754@events.unl.edu",
-      "source": "unl",
-      "title": "Mamma Mia!",
-      "start": "2026-12-21T01:00:00+00:00",
-      "end": "2026-12-21T01:00:00+00:00",
-      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
-      "org": "Andrea Fabiano",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/20/199754/",
-      "description": "A mother. A daughter. 3 possible dads. \nAnd a trip down the aisleyou'll never forget! \n\nSet on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's…",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981573@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-21T14:00:00+00:00",
-      "end": "2026-12-22T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/21/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 9,
-      "other_dates": [
-        "2026-12-22T14:00:00+00:00",
-        "2026-12-23T14:00:00+00:00",
-        "2026-12-24T14:00:00+00:00",
-        "2026-12-25T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978322@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-21T15:00:00+00:00",
-      "end": "2026-12-21T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/21/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-22T15:00:00+00:00",
-        "2026-12-23T15:00:00+00:00",
-        "2026-12-24T15:00:00+00:00",
-        "2026-12-25T15:00:00+00:00",
-        "2026-12-26T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:202858-982510@events.unl.edu",
       "source": "unl",
@@ -129,6 +29,52 @@
         "2027-01-12T01:00:00+00:00",
         "2027-01-19T01:00:00+00:00",
         "2027-01-26T01:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981574@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-22T14:00:00+00:00",
+      "end": "2026-12-23T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/22/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 8,
+      "other_dates": [
+        "2026-12-23T14:00:00+00:00",
+        "2026-12-24T14:00:00+00:00",
+        "2026-12-25T14:00:00+00:00",
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978323@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-22T15:00:00+00:00",
+      "end": "2026-12-22T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/22/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-23T15:00:00+00:00",
+        "2026-12-24T15:00:00+00:00",
+        "2026-12-25T15:00:00+00:00",
+        "2026-12-26T15:00:00+00:00",
+        "2026-12-27T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -227,6 +173,25 @@
       "other_dates": [
         "2027-01-01T06:05:00+00:00",
         "2027-01-08T06:05:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13034522",
+      "source": "engage",
+      "title": "winter break sunday meetings",
+      "start": "2026-12-27T18:00:00+00:00",
+      "end": "2026-12-28T00:00:00+00:00",
+      "location": "Avery 110",
+      "org": "Lincoln Fantasy And Science Fiction Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13034522",
+      "description": "Sunday meetings for club but in a different location due to the Union being closed for winter break.",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-03T18:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -484,8 +449,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12983903",
       "description": "We will be meeting weekly to discuss event planning",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-19T22:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -501,9 +468,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12990988",
       "description": "Please see our website and Google calendar for the most up-to-date practice schedule: https://unl.ska.org/karate-class-schedule/ Shotokan Ohshima is a very traditional style and differs from many martial arts schools. Comprehensive, challenging exercise is only one of the many benefits of karate practice. Teaching…",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-13T23:45:00+00:00"
+        "2027-01-13T23:45:00+00:00",
+        "2027-01-19T23:45:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -539,6 +507,25 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13041618",
+      "source": "engage",
+      "title": "Ballroom Club Nights Spring 2027",
+      "start": "2027-01-13T02:30:00+00:00",
+      "end": "2027-01-13T04:30:00+00:00",
+      "location": "Union Ballroom",
+      "org": "Ballroom Dance Club",
+      "category": "Arts",
+      "url": "https://unl.campuslabs.com/engage/event/13041618",
+      "description": "Every Tuesday night, the Ballroom Club hosts free dance lessons for students and community members.",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-20T02:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -761,7 +748,9 @@
       "category": null,
       "url": "http://events.unl.edu/2027/01/14/204904/",
       "description": "Curious about studying abroad? Drop into a virtual advising session and chat with our expert Global Experiences Coordinators about programs, destinations, scholarships, finances, or anything else you're wondering about. It's completely informal, so come with questions and leave with answers, no commitment required.",
-      "units": [],
+      "units": [
+        "cehs"
+      ],
       "occurrence_count": 5,
       "other_dates": [
         "2027-01-21T17:00:00+00:00",
@@ -1178,6 +1167,91 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13023568",
+      "source": "engage",
+      "title": "Pre-OT Club Meeting",
+      "start": "2027-01-19T23:00:00+00:00",
+      "end": "2027-01-20T00:00:00+00:00",
+      "location": "Nebraska Union",
+      "org": "Pre-Occupational Therapy Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13023568",
+      "description": "The Pre-Occupational Therapy Club comes together with the primary goal of educating students on campus about the nature of Occupational Therapy and its potential as a career choice. We also want to inform students of prospective Occupational Therapy programs to apply to and the application process itself. In order to…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12983809",
+      "source": "engage",
+      "title": "Thompson Scholars Society: General Meeting",
+      "start": "2027-01-19T23:30:00+00:00",
+      "end": "2027-01-20T01:00:00+00:00",
+      "location": "JGMC/Union",
+      "org": "Thompson Scholar Society",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/12983809",
+      "description": "We will be hosting biweekly events for students.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13010579",
+      "source": "engage",
+      "title": "Engineering Student Advisory Board (eSAB) General Meeting",
+      "start": "2027-01-20T00:30:00+00:00",
+      "end": "2027-01-20T02:30:00+00:00",
+      "location": "Kiewit Hall A249",
+      "org": "Engineering Student Advisory Board",
+      "category": "GroupBusiness",
+      "url": "https://unl.campuslabs.com/engage/event/13010579",
+      "description": "Members of the board meet in alternating cycles of general and committee meetings. These meetings facilitate event planning and student program funding. They also provide updates on registered student organizations current happenings.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12989305",
+      "source": "engage",
+      "title": "Card Making Meeting",
+      "start": "2027-01-20T02:00:00+00:00",
+      "end": "2027-01-20T03:00:00+00:00",
+      "location": "Union",
+      "org": "Letters of Love",
+      "category": "CommunityService",
+      "url": "https://unl.campuslabs.com/engage/event/12989305",
+      "description": "Join us in making cards for children battling chronic illnesses across the globe! Let's make the world a kinder place one card at a time!!",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13031133",
+      "source": "engage",
+      "title": "Recruitment Booth",
+      "start": "2027-01-20T17:00:00+00:00",
+      "end": "2027-01-20T19:00:00+00:00",
+      "location": "Love Library (Under the walkway between North and South)",
+      "org": "Dance Marathon",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13031133",
+      "description": "Dance Marathon will host a recruitment booth by the library to encourage student to register for HuskerThon.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:201451@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Extension Regional Food System Initiative Speaker Series",
@@ -1210,6 +1284,26 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204909@events.unl.edu",
+      "source": "unl",
+      "title": "UNL Food Science Club Meeting",
+      "start": "2027-01-20T22:00:00+00:00",
+      "end": "2027-01-20T22:00:00+00:00",
+      "location": "Food Innovation Center Room FIC 111",
+      "org": "Jennifer Auchtung",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/20/204909/",
+      "description": "The UNL Food Science Club Meeting is an opportunity for students interested in food science and technology to come together, connect with fellow students, and engage with the food industry and the Department of Food Science and Technology at the University of Nebraska-Lincoln.\n\nDuring meetings, participants can:\n-…",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2027-02-03T22:00:00+00:00",
+        "2027-02-17T22:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1325,11 +1419,12 @@
         "finance",
         "management"
       ],
-      "occurrence_count": 4,
+      "occurrence_count": 5,
       "other_dates": [
         "2027-01-28T21:00:00+00:00",
         "2027-02-04T21:00:00+00:00",
-        "2027-02-11T21:00:00+00:00"
+        "2027-02-11T21:00:00+00:00",
+        "2027-02-18T21:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -2191,6 +2286,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204905@events.unl.edu",
+      "source": "unl",
+      "title": "February First Friday",
+      "start": "2027-02-05T23:00:00+00:00",
+      "end": "2027-02-06T01:00:00+00:00",
+      "location": "Sheldon Museum of Art Room",
+      "org": "Sheldon Museum",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/05/204905/",
+      "description": "Start your weekend at Sheldon on the first Friday of each month with extended museum hours and special events.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:199761@events.unl.edu",
       "source": "unl",
       "title": "The Music of Billy Joel and Elton John starring Michael Cavanaugh",
@@ -2584,6 +2696,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204906@events.unl.edu",
+      "source": "unl",
+      "title": "Art and Bubbly: Valentine's at Sheldon Museum of Art",
+      "start": "2027-02-14T00:00:00+00:00",
+      "end": "2027-02-14T02:30:00+00:00",
+      "location": "Sheldon Museum of Art Room",
+      "org": "Sheldon Museum",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/13/204906/",
+      "description": "$44 for members, $55 for non-members\n\nGet lovey-dovey at Sheldon Contemporaries' Third Annual\nArt & Bubbly-a Valentine's fête featuring specialty\nsnacks and cocktails, romantic gallery tours, and other\nheartwarming, hands-on activities. The perfect date night,\nGalentine's Day gathering, or sweet solo adventure for…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:202021@events.unl.edu",
       "source": "unl",
       "title": "Peace Corps Prep Application Deadline",
@@ -2752,6 +2881,148 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/18/200353/",
       "description": "The Nebraska Women in Agriculture Conference is an annual two-day event event that brings together people involved in Nebraska's agricultural industry to learn, connect, and strengthen their operations. Through workshops and presentations, participants gain tools to manage risk, improve farm and ranch businesses, and…",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-19T15:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204616@events.unl.edu",
+      "source": "unl",
+      "title": "Career Connections: Discovering Careers in Natural Resources and Horticulture",
+      "start": "2027-02-18T16:00:00+00:00",
+      "end": "2027-02-18T19:30:00+00:00",
+      "location": "Hardin Hall Room South Lobby",
+      "org": "Bridget Gross",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/204616/",
+      "description": "Please join us for Career Connections: Discovering Careers in Natural Resources and Horticulture! At this event, students will have the opportunity to connect with employers and learn about the vast range of internship, full-time and volunteer possibilities in natural resources, sustainability, and horticulture. \n\nFor…",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204702@events.unl.edu",
+      "source": "unl",
+      "title": "PlantNebraska Plant Talk: Evergreens for Nebraska",
+      "start": "2027-02-18T18:00:00+00:00",
+      "end": "2027-02-18T19:00:00+00:00",
+      "location": "",
+      "org": "PlantNebraska",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/204702/",
+      "description": "PlantNebraska will offer a free Plant Talk webinar on Evergreens for Nebraska on Thursday, February 18, at 12 noon CT on Zoom. Green Infrastructure Coordinator Justin Evertson will cover some of the best evergreens for planting in Nebraska, including uncommon types that deserve a closer look.\n\nAll Plant Talks are open…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203135@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Graduate Student Grant Writing Seminar: Getting Started",
+      "start": "2027-02-18T19:00:00+00:00",
+      "end": "2027-02-18T22:45:00+00:00",
+      "location": "Willa S. Cather Dining Complex Room Red Cloud Suite",
+      "org": "Lisa Kinkaid",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/203135/",
+      "description": "The Office of Research and Innovation will be offering a grant writing seminar for graduate students presented by Dr. John Robertson on Feb. 18, 2027. The seminar will take place 1-4:45 p.m. at the Willa S. Cather Dining Complex, Red Cloud Room. Registration is required. \n\nThe seminar will comprehensively address both…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204551@events.unl.edu",
+      "source": "unl",
+      "title": "Open SARV Workshop",
+      "start": "2027-02-18T23:00:00+00:00",
+      "end": "2027-02-19T00:30:00+00:00",
+      "location": "Louise Pound Hall Room Room TBD",
+      "org": "CARE",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/204551/",
+      "description": "Engage in conversation with fellow Huskers in a safe and inclusive environment while increasing a shared sense of responsibility and community. \n\nFirst-year undergraduate students are required to attend an in-person SARV workshop. OPEN workshops are intended for first-year students who do not live on campus or for…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203745-981416@events.unl.edu",
+      "source": "unl",
+      "title": "Love and Information",
+      "start": "2027-02-19T01:30:00+00:00",
+      "end": "2027-02-19T01:30:00+00:00",
+      "location": "Temple Building Room Studio Theater",
+      "org": "Robbie Exstrom",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/203745/",
+      "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203821@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Rep: Love and Information",
+      "start": "2027-02-19T01:30:00+00:00",
+      "end": "2027-02-19T01:30:00+00:00",
+      "location": "Temple Building Room Studio Theatre",
+      "org": "Robbie Exstrom",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/18/203821/",
+      "description": "The Nebraska Repertory Theatre presents Caryl Churchill's \"Love and Information.\" The play is a fast-moving, kaleidoscopic work that reflects the fragmentation and overload of contemporary life. Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process,…",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200639@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Health Equity Conference",
+      "start": "2027-02-19T14:00:00+00:00",
+      "end": "2027-02-19T22:00:00+00:00",
+      "location": "Nebraska Innovation Campus Conference Center Room",
+      "org": "Minority Health Disparities Initiative",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/19/200639/",
+      "description": "Each year, the Minority Health Disparities Initiative (MHDI) hosts a health equity conference to create space for students, researchers, community health professionals, policymakers, and organizations to come together and share strategies and resources for advancing health equity in Nebraska and beyond. We invite you…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203137@events.unl.edu",
+      "source": "unl",
+      "title": "2027 Grant Writing Seminar: Write Winning Grant Proposals",
+      "start": "2027-02-19T14:30:00+00:00",
+      "end": "2027-02-19T23:00:00+00:00",
+      "location": "Willa S. Cather Dining Complex Room Red Cloud Suite",
+      "org": "Lisa Kinkaid",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/19/203137/",
+      "description": "The Office of Research and Innovation is offering the grant-writing seminar, \"Write Winning Grant Proposals.\" \n\nThis widely acclaimed seminar comprehensively addresses both practical and conceptual aspects that are important to the proposal-writing process. Emphasis is given to such things as idea development,…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
