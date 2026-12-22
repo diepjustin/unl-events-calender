@@ -1,80 +1,34 @@
 {
-  "generated_at": "2026-12-21T18:39:11.117381+00:00",
+  "generated_at": "2026-12-22T16:29:42.298286+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 632
+      "raw_count": 628
     },
     "engage": {
-      "raw_count": 38
+      "raw_count": 47
     }
   },
   "events": [
     {
-      "id": "unl:202858-982510@events.unl.edu",
-      "source": "unl",
-      "title": "Trivia Night",
-      "start": "2026-12-22T01:00:00+00:00",
-      "end": "2026-12-22T03:00:00+00:00",
-      "location": "Barred Owl, The Scarlet Hotel Room Barred Owl",
-      "org": "Summer Otteman",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/21/202858/",
-      "description": "Monday nights just got smarter!\n\nJoin us at Barred Owl every Monday at 7 p.m. for weekly trivia! Gather your smartest friends, build your team of up to 6 people, and put your knowledge to the test.\n* Prizes for the winning teams\n* Teams of up to 6\n* One phone per team\n* Every Monday at 7 p.m.\n\nGrab your crew and make…",
-      "units": [],
-      "occurrence_count": 9,
-      "other_dates": [
-        "2026-12-29T01:00:00+00:00",
-        "2027-01-05T01:00:00+00:00",
-        "2027-01-12T01:00:00+00:00",
-        "2027-01-19T01:00:00+00:00",
-        "2027-01-26T01:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981574@events.unl.edu",
+      "id": "unl:204198-981575@events.unl.edu",
       "source": "unl",
       "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-22T14:00:00+00:00",
-      "end": "2026-12-23T02:00:00+00:00",
+      "start": "2026-12-23T14:00:00+00:00",
+      "end": "2026-12-24T02:00:00+00:00",
       "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
       "org": "Brooke Goedert",
       "category": null,
-      "url": "http://events.unl.edu/2026/12/22/204198/",
+      "url": "http://events.unl.edu/2026/12/23/204198/",
       "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
       "units": [],
-      "occurrence_count": 8,
+      "occurrence_count": 7,
       "other_dates": [
-        "2026-12-23T14:00:00+00:00",
         "2026-12-24T14:00:00+00:00",
         "2026-12-25T14:00:00+00:00",
         "2026-12-26T14:00:00+00:00",
-        "2026-12-27T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978323@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-22T15:00:00+00:00",
-      "end": "2026-12-22T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/22/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-23T15:00:00+00:00",
-        "2026-12-24T15:00:00+00:00",
-        "2026-12-25T15:00:00+00:00",
-        "2026-12-26T15:00:00+00:00",
-        "2026-12-27T15:00:00+00:00"
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -98,6 +52,29 @@
         "2026-12-26T14:00:00+00:00",
         "2026-12-27T14:00:00+00:00",
         "2026-12-28T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978324@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-23T15:00:00+00:00",
+      "end": "2026-12-23T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/23/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-24T15:00:00+00:00",
+        "2026-12-25T15:00:00+00:00",
+        "2026-12-26T15:00:00+00:00",
+        "2026-12-27T15:00:00+00:00",
+        "2026-12-28T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -197,6 +174,29 @@
       "noise_reason": null
     },
     {
+      "id": "unl:202858-982511@events.unl.edu",
+      "source": "unl",
+      "title": "Trivia Night",
+      "start": "2026-12-29T01:00:00+00:00",
+      "end": "2026-12-29T03:00:00+00:00",
+      "location": "Barred Owl, The Scarlet Hotel Room Barred Owl",
+      "org": "Summer Otteman",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/28/202858/",
+      "description": "Monday nights just got smarter!\n\nJoin us at Barred Owl every Monday at 7 p.m. for weekly trivia! Gather your smartest friends, build your team of up to 6 people, and put your knowledge to the test.\n* Prizes for the winning teams\n* Teams of up to 6\n* One phone per team\n* Every Monday at 7 p.m.\n\nGrab your crew and make…",
+      "units": [],
+      "occurrence_count": 8,
+      "other_dates": [
+        "2027-01-05T01:00:00+00:00",
+        "2027-01-12T01:00:00+00:00",
+        "2027-01-19T01:00:00+00:00",
+        "2027-01-26T01:00:00+00:00",
+        "2027-02-02T01:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204699@events.unl.edu",
       "source": "unl",
       "title": "New Year's Eve Dinner at Well and Good",
@@ -210,25 +210,6 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:202432-980776@events.unl.edu",
-      "source": "unl",
-      "title": "First Friday at The Eloise Kruger Gallery of Miniatures",
-      "start": "2027-01-01T21:00:00+00:00",
-      "end": "2027-01-02T00:00:00+00:00",
-      "location": "Oldfather Hall Room Room 831",
-      "org": "Linda Kohlstaedt/Kruger Gallery",
-      "category": null,
-      "url": "http://events.unl.edu/2027/01/01/202432/",
-      "description": "Step into a World in Miniature!\n\nJoin us for First Friday in the Gallery, our monthly open house at The Eloise Kruger Gallery of Miniatures. Wander through tiny worlds, discover remarkable craftsmanship, and enjoy an afternoon of big imagination in small scale. Admission is always free and open to the public. Stop by…",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-02-05T21:00:00+00:00"
-      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -265,9 +246,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13010788",
       "description": "general meeting for the LFSF to discuss club events and activities",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-14T01:00:00+00:00"
+        "2027-01-14T01:00:00+00:00",
+        "2027-01-21T01:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -468,10 +450,11 @@
       "url": "https://unl.campuslabs.com/engage/event/12990988",
       "description": "Please see our website and Google calendar for the most up-to-date practice schedule: https://unl.ska.org/karate-class-schedule/ Shotokan Ohshima is a very traditional style and differs from many martial arts schools. Comprehensive, challenging exercise is only one of the many benefits of karate practice. Teaching…",
       "units": [],
-      "occurrence_count": 3,
+      "occurrence_count": 4,
       "other_dates": [
         "2027-01-13T23:45:00+00:00",
-        "2027-01-19T23:45:00+00:00"
+        "2027-01-19T23:45:00+00:00",
+        "2027-01-20T23:45:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -661,8 +644,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13021789",
       "description": "We are a campus ministry where all are welcomed as we serve and learn about our Lord Jesus Christ in community, where we encourage each other, listen and grow in the Truth and love of or Lord Jesus Christ!! This is a place where you can find community and learn what the Bible says about Jesus and everything! We desire…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-21T01:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -678,8 +663,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12986139",
       "description": "A large group service with elements of worship, community, and preaching.",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-21T01:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -695,8 +682,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12984452",
       "description": "Regular club meeting that includes learning new swing dance moves as well as line dancing and free dancing.",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-21T02:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1252,6 +1241,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13004287",
+      "source": "engage",
+      "title": "MCLA Tabling",
+      "start": "2027-01-20T19:45:00+00:00",
+      "end": "2027-01-20T21:45:00+00:00",
+      "location": "Union booths",
+      "org": "Muslim Community Learning Association",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13004287",
+      "description": "Join MCLA at our upcoming tabling event to connect with our members and learn about our organization's mission and upcoming activities. We will also be giving away free English translations of the Quran to anyone interested in learning more about Islam. All students are welcome to stop by",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:201451@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Extension Regional Food System Initiative Speaker Series",
@@ -1308,6 +1314,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:12995607",
+      "source": "engage",
+      "title": "General Meeting",
+      "start": "2027-01-20T23:00:00+00:00",
+      "end": "2027-01-21T00:00:00+00:00",
+      "location": "Nebraska Union",
+      "org": "UNL Students for Life",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/12995607",
+      "description": "General meeting to discuss pro-life news, and mingle with other pro-lifers.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204849@events.unl.edu",
       "source": "unl",
       "title": "Prevent Suicide Open Training",
@@ -1344,6 +1367,40 @@
         "2027-02-04T01:00:00+00:00",
         "2027-02-11T01:00:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13025636",
+      "source": "engage",
+      "title": "MEDLIFE General Member Meeting",
+      "start": "2027-01-21T01:00:00+00:00",
+      "end": "2027-01-21T02:00:00+00:00",
+      "location": "Nebraska Union",
+      "org": "University of Nebraska - Lincoln MEDLIFE Chapter",
+      "category": "ThoughtfulLearning",
+      "url": "https://unl.campuslabs.com/engage/event/13025636",
+      "description": "General meeting for UNL MEDLIFE!",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13024654",
+      "source": "engage",
+      "title": "Student Mobilization Meeting",
+      "start": "2027-01-21T01:00:00+00:00",
+      "end": "2027-01-21T03:30:00+00:00",
+      "location": "Red Cloud Room A",
+      "org": "Student Mobilization",
+      "category": "Spirituality",
+      "url": "https://unl.campuslabs.com/engage/event/13024654",
+      "description": "Students will come to hear a talk about the bible and how faith relates to college.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1862,8 +1919,10 @@
       "url": "http://events.unl.edu/2027/01/29/203662/",
       "description": "Lace up the skates and hit the rink for ice skating! Skaters of all levels are welcome.\n\nAdmission is free for any UNL student - just bring your NCard.\n\nSkate rentals: $6\nPublic admission: $6",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-20T01:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2262,6 +2321,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/04/199760/",
       "description": "Bizet's Carmen has seen countless interpretations over the past 150 years, but never one like this. Acclaimed choreographer Gustavo Ramrez Sansano brings this full-length ballet to the stage, inspired by tauromaquia - the art of bullfighting - breathing a modern life into this legendary character. Highly original and…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202432-980777@events.unl.edu",
+      "source": "unl",
+      "title": "First Friday at The Eloise Kruger Gallery of Miniatures",
+      "start": "2027-02-05T21:00:00+00:00",
+      "end": "2027-02-06T00:00:00+00:00",
+      "location": "Oldfather Hall Room Room 831",
+      "org": "Linda Kohlstaedt/Kruger Gallery",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/05/202432/",
+      "description": "Step into a World in Miniature!\n\nJoin us for First Friday in the Gallery, our monthly open house at The Eloise Kruger Gallery of Miniatures. Wander through tiny worlds, discover remarkable craftsmanship, and enjoy an afternoon of big imagination in small scale. Admission is always free and open to the public. Stop by…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -2971,8 +3047,10 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-20T01:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2990,8 +3068,10 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-20T01:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3023,6 +3103,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/19/203137/",
       "description": "The Office of Research and Innovation is offering the grant-writing seminar, \"Write Winning Grant Proposals.\" \n\nThis widely acclaimed seminar comprehensively addresses both practical and conceptual aspects that are important to the proposal-writing process. Emphasis is given to such things as idea development,…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204891@events.unl.edu",
+      "source": "unl",
+      "title": "Life in Lincoln: Unplug and Play",
+      "start": "2027-02-19T23:30:00+00:00",
+      "end": "2027-02-20T01:30:00+00:00",
+      "location": "Love Library South Room",
+      "org": "Addy Pethoud",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/19/204891/",
+      "description": "Life in Lincoln is a series of FREE activities hosted on select Fridays for UNL students to gather and enjoy. \n\n**********\nTHIS WEEK's ACTIVITY:\nUnplug & Play at Love Library\n\nAn evening of screen-free fun & activities without your laptop, phone, and other devices. \n\nEnjoy for free:\n- board games & puzzles\n- exploring…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
