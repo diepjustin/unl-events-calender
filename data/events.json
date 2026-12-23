@@ -1,84 +1,15 @@
 {
-  "generated_at": "2026-12-22T16:29:42.298286+00:00",
+  "generated_at": "2026-12-23T16:19:25.102365+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
       "raw_count": 628
     },
     "engage": {
-      "raw_count": 47
+      "raw_count": 53
     }
   },
   "events": [
-    {
-      "id": "unl:204198-981575@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-23T14:00:00+00:00",
-      "end": "2026-12-24T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/23/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 7,
-      "other_dates": [
-        "2026-12-24T14:00:00+00:00",
-        "2026-12-25T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00",
-        "2026-12-27T14:00:00+00:00",
-        "2026-12-28T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204827-982540@events.unl.edu",
-      "source": "unl",
-      "title": "NIC Holiday Hours",
-      "start": "2026-12-23T14:00:00+00:00",
-      "end": "2026-12-23T23:00:00+00:00",
-      "location": "Nebraska Innovation Campus Room",
-      "org": "Nebraska Innovation Campus",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/23/204827/",
-      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
-      "units": [],
-      "occurrence_count": 12,
-      "other_dates": [
-        "2026-12-24T14:00:00+00:00",
-        "2026-12-25T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00",
-        "2026-12-27T14:00:00+00:00",
-        "2026-12-28T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978324@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-23T15:00:00+00:00",
-      "end": "2026-12-23T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/23/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-24T15:00:00+00:00",
-        "2026-12-25T15:00:00+00:00",
-        "2026-12-26T15:00:00+00:00",
-        "2026-12-27T15:00:00+00:00",
-        "2026-12-28T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:204820@events.unl.edu",
       "source": "unl",
@@ -130,6 +61,75 @@
         "2026-12-25T13:00:00+00:00",
         "2026-12-31T13:00:00+00:00",
         "2027-01-01T13:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981576@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-24T14:00:00+00:00",
+      "end": "2026-12-25T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/24/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 6,
+      "other_dates": [
+        "2026-12-25T14:00:00+00:00",
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00",
+        "2026-12-29T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982541@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2026-12-24T14:00:00+00:00",
+      "end": "2026-12-24T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/24/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 11,
+      "other_dates": [
+        "2026-12-25T14:00:00+00:00",
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00",
+        "2026-12-29T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978325@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-24T15:00:00+00:00",
+      "end": "2026-12-24T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/24/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-25T15:00:00+00:00",
+        "2026-12-26T15:00:00+00:00",
+        "2026-12-27T15:00:00+00:00",
+        "2026-12-28T15:00:00+00:00",
+        "2026-12-29T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -815,8 +815,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13022867",
       "description": "Join us every Thursday at 5pm in Union 234 to hang out, talk, and have a good time. Following social hour, we have weekly meetings at 6pm to discuss varying topics related to the LGBTQA+ community and do fun activities. Check our Instagram Page for more details!",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-22T00:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -832,8 +834,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13021760",
       "description": "A Bible study group fellowship night on City Campus at UNL.",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-22T00:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -849,8 +853,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12986818",
       "description": "SustainUNL holds weekly meetings every Thursday from 7-8 PM in the Nebraska Union. We use this time to organize community volunteering and activism as well as to facilitate conversations about sustainability and how we can be eco-friendly in our own lives. Everyone is welcome to attend--we love to see new faces!",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-22T01:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -866,8 +872,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13024139",
       "description": "Khaos gaming: a meeting where members can play and try new ttrpg systems Creative night: Creative night is to work on creative projects together",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-22T01:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1483,6 +1491,40 @@
         "2027-02-11T21:00:00+00:00",
         "2027-02-18T21:00:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12490237",
+      "source": "engage",
+      "title": "Popcorn Pop-Up: CARE -AND- Clifton Strengths Institute",
+      "start": "2027-01-21T21:00:00+00:00",
+      "end": "2027-01-21T22:00:00+00:00",
+      "location": "Nebraska Union: The Crib",
+      "org": "Housing and Dining",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/12490237",
+      "description": "Popcorn Pop-Up is the best hour of the week. An afternoon social hour with fellow Huskers. It’s free for every student, staff, and faculty with NCard. Snack on fresh-popped popcorn directly from the kettle. Join in the activity while learning about campus organizations and departments. Mingle with friends and new…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13038329",
+      "source": "engage",
+      "title": "MCLA Spring Welcome",
+      "start": "2027-01-21T23:00:00+00:00",
+      "end": "2027-01-22T01:00:00+00:00",
+      "location": "Ubuntu Room/202",
+      "org": "Muslim Community Learning Association",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13038329",
+      "description": "Welcome back, Huskers! Kick off the Spring semester with the Muslim Community Learning Association (MCLA). Join us for our first social of the new term—a relaxed, low-pressure space to reconnect after winter break, meet the student executive team , and find new faces on campus.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2451,6 +2493,23 @@
       "noise_reason": null
     },
     {
+      "id": "unl:204960@events.unl.edu",
+      "source": "unl",
+      "title": "E.N. Thompson Forum: A Lecture by Rebecca Nagle",
+      "start": "2027-02-09T23:30:00+00:00",
+      "end": "2027-02-10T00:30:00+00:00",
+      "location": "Nebraska Union Room Swanson Auditorium",
+      "org": "E.N. Thompson Forum on World Issues",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/09/204960/",
+      "description": "Rebecca Nagle is an award-winning journalist and advocate, citizen of the Cherokee Nation, host of \"This Land\" podcast, and author of \"By the Fire We Carry: The Generation-Long Fight for Justice on Native Land.\" Based on her \"First America\" podcast featuring leading Native historians, she will discuss how the…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:202059@events.unl.edu",
       "source": "unl",
       "title": "Initial Pesticide Training - Columbus",
@@ -3047,9 +3106,10 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-02-20T01:30:00+00:00"
+        "2027-02-20T01:30:00+00:00",
+        "2027-02-21T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3068,9 +3128,10 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-02-20T01:30:00+00:00"
+        "2027-02-20T01:30:00+00:00",
+        "2027-02-21T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
