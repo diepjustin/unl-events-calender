@@ -1,139 +1,15 @@
 {
-  "generated_at": "2026-12-23T16:19:25.102365+00:00",
+  "generated_at": "2026-12-24T16:09:20.807049+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 628
+      "raw_count": 623
     },
     "engage": {
       "raw_count": 53
     }
   },
   "events": [
-    {
-      "id": "unl:204820@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Innovation Studio Reduced Hours",
-      "start": "2026-12-23T18:00:00+00:00",
-      "end": "2026-12-23T22:00:00+00:00",
-      "location": "Nebraska Innovation Studio Room",
-      "org": "Nebraska Innovation Studio",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/23/204820/",
-      "description": "Nebraska Innovation Studio will be open today from 12:00 - 4:00 p.m.",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204441@events.unl.edu",
-      "source": "unl",
-      "title": "Owling at the Moon",
-      "start": "2026-12-23T22:00:00+00:00",
-      "end": "2026-12-24T05:00:00+00:00",
-      "location": "Well & Good, The Scarlet Hotel Room",
-      "org": "Summer Ottemann",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/23/204441/",
-      "description": "Join us at Barred Owl for an evening inspired by the cold moon, featuring curated music, a specialty themed cocktail, and rooftop views. Gather with friends, sip something unique, and make the most of a summer night under the moonlight.\n\nCan't make it this month? Owling at the Moon returns with every full moon.",
-      "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204822@events.unl.edu",
-      "source": "unl",
-      "title": "The Mill Coffee and Bistro Closed",
-      "start": "2026-12-24T13:00:00+00:00",
-      "end": "2026-12-25T00:00:00+00:00",
-      "location": "The Mill Coffee & Bistro Room",
-      "org": "The Mill Coffee & Bistro",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/24/204822/",
-      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
-      "units": [],
-      "occurrence_count": 4,
-      "other_dates": [
-        "2026-12-25T13:00:00+00:00",
-        "2026-12-31T13:00:00+00:00",
-        "2027-01-01T13:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981576@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-24T14:00:00+00:00",
-      "end": "2026-12-25T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/24/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 6,
-      "other_dates": [
-        "2026-12-25T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00",
-        "2026-12-27T14:00:00+00:00",
-        "2026-12-28T14:00:00+00:00",
-        "2026-12-29T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204827-982541@events.unl.edu",
-      "source": "unl",
-      "title": "NIC Holiday Hours",
-      "start": "2026-12-24T14:00:00+00:00",
-      "end": "2026-12-24T23:00:00+00:00",
-      "location": "Nebraska Innovation Campus Room",
-      "org": "Nebraska Innovation Campus",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/24/204827/",
-      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
-      "units": [],
-      "occurrence_count": 11,
-      "other_dates": [
-        "2026-12-25T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00",
-        "2026-12-27T14:00:00+00:00",
-        "2026-12-28T14:00:00+00:00",
-        "2026-12-29T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978325@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-24T15:00:00+00:00",
-      "end": "2026-12-24T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/24/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-25T15:00:00+00:00",
-        "2026-12-26T15:00:00+00:00",
-        "2026-12-27T15:00:00+00:00",
-        "2026-12-28T15:00:00+00:00",
-        "2026-12-29T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:201989-980466@events.unl.edu",
       "source": "unl",
@@ -150,6 +26,94 @@
       "other_dates": [
         "2027-01-01T06:05:00+00:00",
         "2027-01-08T06:05:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204823@events.unl.edu",
+      "source": "unl",
+      "title": "The Mill Coffee and Bistro Closed",
+      "start": "2026-12-25T13:00:00+00:00",
+      "end": "2026-12-26T00:00:00+00:00",
+      "location": "The Mill Coffee & Bistro Room",
+      "org": "The Mill Coffee & Bistro",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/25/204823/",
+      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2026-12-31T13:00:00+00:00",
+        "2027-01-01T13:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981577@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-25T14:00:00+00:00",
+      "end": "2026-12-26T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/25/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 5,
+      "other_dates": [
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00",
+        "2026-12-29T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982542@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2026-12-25T14:00:00+00:00",
+      "end": "2026-12-25T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/25/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 10,
+      "other_dates": [
+        "2026-12-26T14:00:00+00:00",
+        "2026-12-27T14:00:00+00:00",
+        "2026-12-28T14:00:00+00:00",
+        "2026-12-29T14:00:00+00:00",
+        "2026-12-30T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978326@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-25T15:00:00+00:00",
+      "end": "2026-12-25T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/25/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-26T15:00:00+00:00",
+        "2026-12-27T15:00:00+00:00",
+        "2026-12-28T15:00:00+00:00",
+        "2026-12-29T15:00:00+00:00",
+        "2026-12-30T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3106,10 +3070,11 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 3,
+      "occurrence_count": 4,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
-        "2027-02-21T01:30:00+00:00"
+        "2027-02-21T01:30:00+00:00",
+        "2027-02-22T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3181,6 +3146,42 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/19/204891/",
       "description": "Life in Lincoln is a series of FREE activities hosted on select Fridays for UNL students to gather and enjoy. \n\n**********\nTHIS WEEK's ACTIVITY:\nUnplug & Play at Love Library\n\nAn evening of screen-free fun & activities without your laptop, phone, and other devices. \n\nEnjoy for free:\n- board games & puzzles\n- exploring…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203824@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Rep: Love and Information",
+      "start": "2027-02-21T20:00:00+00:00",
+      "end": "2027-02-21T20:00:00+00:00",
+      "location": "Temple Building Room Studio Theatre",
+      "org": "Robbie Exstrom",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/21/203824/",
+      "description": "The Nebraska Repertory Theatre presents Caryl Churchill's \"Love and Information.\" The play is a fast-moving, kaleidoscopic work that reflects the fragmentation and overload of contemporary life. Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process,…",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199766@events.unl.edu",
+      "source": "unl",
+      "title": "Chicka Chicka Boom Boom: The Musical",
+      "start": "2027-02-21T22:00:00+00:00",
+      "end": "2027-02-21T22:00:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/21/199766/",
+      "description": "The beloved children's storybook bursts onto the stage in a bright, musical, and joy-filled celebration of letters, words, and imagination. With infectious rhythms, dazzling puppets, and lively dancing, this high-energy production transforms the beloved story into a whirlwind of color, creativity, and fun. Amid the…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
