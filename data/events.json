@@ -1,70 +1,29 @@
 {
-  "generated_at": "2026-12-24T16:09:20.807049+00:00",
+  "generated_at": "2026-12-25T16:16:03.149122+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 623
+      "raw_count": 619
     },
     "engage": {
-      "raw_count": 53
+      "raw_count": 54
     }
   },
   "events": [
     {
-      "id": "unl:201989-980466@events.unl.edu",
-      "source": "unl",
-      "title": "Football Pick 'Em",
-      "start": "2026-12-25T06:05:00+00:00",
-      "end": "2026-12-26T01:00:00+00:00",
-      "location": "",
-      "org": "Aaron Dueker",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/25/201989/",
-      "description": "FREE ENTRY and a new pool every week! Sign up on IM Leagues and see if you can correctly predict the winner of each selected matchup. \nEntry Fee: FREE\n\nPlay Begins: Saturday, August 29\n\nLeagues: Open",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2027-01-01T06:05:00+00:00",
-        "2027-01-08T06:05:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204823@events.unl.edu",
-      "source": "unl",
-      "title": "The Mill Coffee and Bistro Closed",
-      "start": "2026-12-25T13:00:00+00:00",
-      "end": "2026-12-26T00:00:00+00:00",
-      "location": "The Mill Coffee & Bistro Room",
-      "org": "The Mill Coffee & Bistro",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/25/204823/",
-      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
-      "units": [],
-      "occurrence_count": 3,
-      "other_dates": [
-        "2026-12-31T13:00:00+00:00",
-        "2027-01-01T13:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981577@events.unl.edu",
+      "id": "unl:204198-981578@events.unl.edu",
       "source": "unl",
       "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-25T14:00:00+00:00",
-      "end": "2026-12-26T02:00:00+00:00",
+      "start": "2026-12-26T14:00:00+00:00",
+      "end": "2026-12-27T02:00:00+00:00",
       "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
       "org": "Brooke Goedert",
       "category": null,
-      "url": "http://events.unl.edu/2026/12/25/204198/",
+      "url": "http://events.unl.edu/2026/12/26/204198/",
       "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
       "units": [],
-      "occurrence_count": 5,
+      "occurrence_count": 4,
       "other_dates": [
-        "2026-12-26T14:00:00+00:00",
         "2026-12-27T14:00:00+00:00",
         "2026-12-28T14:00:00+00:00",
         "2026-12-29T14:00:00+00:00"
@@ -73,47 +32,47 @@
       "noise_reason": null
     },
     {
-      "id": "unl:204827-982542@events.unl.edu",
+      "id": "unl:204827-982543@events.unl.edu",
       "source": "unl",
       "title": "NIC Holiday Hours",
-      "start": "2026-12-25T14:00:00+00:00",
-      "end": "2026-12-25T23:00:00+00:00",
+      "start": "2026-12-26T14:00:00+00:00",
+      "end": "2026-12-26T23:00:00+00:00",
       "location": "Nebraska Innovation Campus Room",
       "org": "Nebraska Innovation Campus",
       "category": null,
-      "url": "http://events.unl.edu/2026/12/25/204827/",
+      "url": "http://events.unl.edu/2026/12/26/204827/",
       "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
       "units": [],
-      "occurrence_count": 10,
+      "occurrence_count": 9,
       "other_dates": [
-        "2026-12-26T14:00:00+00:00",
         "2026-12-27T14:00:00+00:00",
         "2026-12-28T14:00:00+00:00",
         "2026-12-29T14:00:00+00:00",
-        "2026-12-30T14:00:00+00:00"
+        "2026-12-30T14:00:00+00:00",
+        "2026-12-31T14:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
     },
     {
-      "id": "unl:200835-978326@events.unl.edu",
+      "id": "unl:200835-978327@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-25T15:00:00+00:00",
-      "end": "2026-12-25T15:00:00+00:00",
+      "start": "2026-12-26T15:00:00+00:00",
+      "end": "2026-12-26T15:00:00+00:00",
       "location": "",
       "org": "Kate Dean",
       "category": null,
-      "url": "http://events.unl.edu/2026/12/25/200835/",
+      "url": "http://events.unl.edu/2026/12/26/200835/",
       "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
       "units": [],
       "occurrence_count": 60,
       "other_dates": [
-        "2026-12-26T15:00:00+00:00",
         "2026-12-27T15:00:00+00:00",
         "2026-12-28T15:00:00+00:00",
         "2026-12-29T15:00:00+00:00",
-        "2026-12-30T15:00:00+00:00"
+        "2026-12-30T15:00:00+00:00",
+        "2026-12-31T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -149,13 +108,32 @@
       "url": "http://events.unl.edu/2026/12/28/202858/",
       "description": "Monday nights just got smarter!\n\nJoin us at Barred Owl every Monday at 7 p.m. for weekly trivia! Gather your smartest friends, build your team of up to 6 people, and put your knowledge to the test.\n* Prizes for the winning teams\n* Teams of up to 6\n* One phone per team\n* Every Monday at 7 p.m.\n\nGrab your crew and make…",
       "units": [],
-      "occurrence_count": 8,
+      "occurrence_count": 9,
       "other_dates": [
         "2027-01-05T01:00:00+00:00",
         "2027-01-12T01:00:00+00:00",
         "2027-01-19T01:00:00+00:00",
         "2027-01-26T01:00:00+00:00",
         "2027-02-02T01:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204825@events.unl.edu",
+      "source": "unl",
+      "title": "The Mill Coffee and Bistro Closed",
+      "start": "2026-12-31T13:00:00+00:00",
+      "end": "2027-01-01T00:00:00+00:00",
+      "location": "The Mill Coffee & Bistro Room",
+      "org": "The Mill Coffee & Bistro",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/31/204825/",
+      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-01T13:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -174,6 +152,25 @@
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:201989-980468@events.unl.edu",
+      "source": "unl",
+      "title": "Football Pick 'Em",
+      "start": "2027-01-01T06:05:00+00:00",
+      "end": "2027-01-02T01:00:00+00:00",
+      "location": "",
+      "org": "Aaron Dueker",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/01/201989/",
+      "description": "FREE ENTRY and a new pool every week! Sign up on IM Leagues and see if you can correctly predict the winner of each selected matchup. \nEntry Fee: FREE\n\nPlay Begins: Saturday, August 29\n\nLeagues: Open",
+      "units": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-08T06:05:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1512,6 +1509,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13037971",
+      "source": "engage",
+      "title": "The 24th Annual Martin Luther King Jr. Banquet",
+      "start": "2027-01-24T00:30:00+00:00",
+      "end": "2027-01-24T03:00:00+00:00",
+      "location": "Cenntinal Room",
+      "org": "Afrikan Peoples Union",
+      "category": "Cultural",
+      "url": "https://unl.campuslabs.com/engage/event/13037971",
+      "description": "The 24th Annual Martin Luther King Jr. Banquet hosted by the Afrikan People's Union to celebrate the end of MLK Week. We honor Dr. King's legacy through community and highlighting the accomplishments of those around us. Guided by our motto \"Amandla Ngwathu\" (strength is ours), we will begin our evening with a…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:203864@events.unl.edu",
       "source": "unl",
       "title": "Food Science Scholarship Challenge",
@@ -2237,8 +2251,10 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-23T14:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2256,9 +2272,10 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-02-09T14:30:00+00:00"
+        "2027-02-09T14:30:00+00:00",
+        "2027-02-23T14:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3070,11 +3087,12 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 4,
+      "occurrence_count": 5,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
-        "2027-02-22T01:30:00+00:00"
+        "2027-02-22T01:30:00+00:00",
+        "2027-02-23T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3182,6 +3200,61 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/21/199766/",
       "description": "The beloved children's storybook bursts onto the stage in a bright, musical, and joy-filled celebration of letters, words, and imagination. With infectious rhythms, dazzling puppets, and lively dancing, this high-energy production transforms the beloved story into a whirlwind of color, creativity, and fun. Amid the…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202062@events.unl.edu",
+      "source": "unl",
+      "title": "Initial Pesticide Training - Lincoln",
+      "start": "2027-02-23T14:30:00+00:00",
+      "end": "2027-02-23T23:00:00+00:00",
+      "location": "Lancaster County Extension Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/23/202062/",
+      "description": "Initial Training for commercial/noncommercial applicators.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:202063@events.unl.edu",
+      "source": "unl",
+      "title": "Initial Pesticide Training - Scottsbluff",
+      "start": "2027-02-23T14:30:00+00:00",
+      "end": "2027-02-23T23:00:00+00:00",
+      "location": "Panhandle Research and Extension Center Room Club Room",
+      "org": "Pesticide Safety Education Department",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/23/202063/",
+      "description": "Initial Training for commercial/noncommercial applicators.",
+      "units": [
+        "casnr"
+      ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203982@events.unl.edu",
+      "source": "unl",
+      "title": "New Supervisor Orientation",
+      "start": "2027-02-23T15:00:00+00:00",
+      "end": "2027-02-23T21:00:00+00:00",
+      "location": "Nebraska East Union Room Prairie Suite",
+      "org": "Organizational Development and Training",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/23/203982/",
+      "description": "This program gives new supervisors (and those wanting a refresher) the foundation most supervisors wish they'd had on day one. The morning covers the HR essentials you're now accountable for: the policies you'll use most, classification and compensation basics, and when to call HR before acting. The afternoon focuses…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
