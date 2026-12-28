@@ -1,99 +1,15 @@
 {
-  "generated_at": "2026-12-27T15:53:16.229493+00:00",
+  "generated_at": "2026-12-28T19:47:28.798850+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 611
+      "raw_count": 608
     },
     "engage": {
-      "raw_count": 64
+      "raw_count": 70
     }
   },
   "events": [
-    {
-      "id": "engage:13034522",
-      "source": "engage",
-      "title": "winter break sunday meetings",
-      "start": "2026-12-27T18:00:00+00:00",
-      "end": "2026-12-28T00:00:00+00:00",
-      "location": "Avery 110",
-      "org": "Lincoln Fantasy And Science Fiction Club",
-      "category": "Social",
-      "url": "https://unl.campuslabs.com/engage/event/13034522",
-      "description": "Sunday meetings for club but in a different location due to the Union being closed for winter break.",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-01-03T18:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204198-981580@events.unl.edu",
-      "source": "unl",
-      "title": "It's All About Nature: Photography by Chuck Starr",
-      "start": "2026-12-28T14:00:00+00:00",
-      "end": "2026-12-29T02:00:00+00:00",
-      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
-      "org": "Brooke Goedert",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/28/204198/",
-      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2026-12-29T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204827-982545@events.unl.edu",
-      "source": "unl",
-      "title": "NIC Holiday Hours",
-      "start": "2026-12-28T14:00:00+00:00",
-      "end": "2026-12-28T23:00:00+00:00",
-      "location": "Nebraska Innovation Campus Room",
-      "org": "Nebraska Innovation Campus",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/28/204827/",
-      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
-      "units": [],
-      "occurrence_count": 7,
-      "other_dates": [
-        "2026-12-29T14:00:00+00:00",
-        "2026-12-30T14:00:00+00:00",
-        "2026-12-31T14:00:00+00:00",
-        "2027-01-01T14:00:00+00:00",
-        "2027-01-02T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978329@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-28T15:00:00+00:00",
-      "end": "2026-12-28T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/28/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-29T15:00:00+00:00",
-        "2026-12-30T15:00:00+00:00",
-        "2026-12-31T15:00:00+00:00",
-        "2027-01-01T15:00:00+00:00",
-        "2027-01-02T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:202858-982511@events.unl.edu",
       "source": "unl",
@@ -113,6 +29,69 @@
         "2027-01-19T01:00:00+00:00",
         "2027-01-26T01:00:00+00:00",
         "2027-02-02T01:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204198-981581@events.unl.edu",
+      "source": "unl",
+      "title": "It's All About Nature: Photography by Chuck Starr",
+      "start": "2026-12-29T14:00:00+00:00",
+      "end": "2026-12-30T02:00:00+00:00",
+      "location": "Nebraska Innovation Campus, 2nd Floor Link Room",
+      "org": "Brooke Goedert",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/29/204198/",
+      "description": "It's All About Nature showcases the work of professional photographer Chuck Starr, a lifelong Nebraska resident whose passion for photography began in his youth with film cameras. As photography evolved into the digital age, Starr embraced new technology while continuing to capture the natural beauty of the…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982546@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2026-12-29T14:00:00+00:00",
+      "end": "2026-12-29T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/29/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 6,
+      "other_dates": [
+        "2026-12-30T14:00:00+00:00",
+        "2026-12-31T14:00:00+00:00",
+        "2027-01-01T14:00:00+00:00",
+        "2027-01-02T14:00:00+00:00",
+        "2027-01-03T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978330@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-29T15:00:00+00:00",
+      "end": "2026-12-29T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/29/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2026-12-30T15:00:00+00:00",
+        "2026-12-31T15:00:00+00:00",
+        "2027-01-01T15:00:00+00:00",
+        "2027-01-02T15:00:00+00:00",
+        "2027-01-03T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -169,6 +148,23 @@
       "other_dates": [
         "2027-01-08T06:05:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13034523",
+      "source": "engage",
+      "title": "winter break sunday meetings",
+      "start": "2027-01-03T18:00:00+00:00",
+      "end": "2027-01-04T00:00:00+00:00",
+      "location": "Avery 110",
+      "org": "Lincoln Fantasy And Science Fiction Club",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13034523",
+      "description": "Sunday meetings for club but in a different location due to the Union being closed for winter break.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -397,9 +393,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12983903",
       "description": "We will be meeting weekly to discuss event planning",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-19T22:30:00+00:00"
+        "2027-01-19T22:30:00+00:00",
+        "2027-01-26T22:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -471,9 +468,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13041618",
       "description": "Every Tuesday night, the Ballroom Club hosts free dance lessons for students and community members.",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-20T02:30:00+00:00"
+        "2027-01-20T02:30:00+00:00",
+        "2027-01-27T02:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -1177,8 +1175,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13010579",
       "description": "Members of the board meet in alternating cycles of general and committee meetings. These meetings facilitate event planning and student program funding. They also provide updates on registered student organizations current happenings.",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-27T00:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -1452,12 +1452,13 @@
         "finance",
         "management"
       ],
-      "occurrence_count": 5,
+      "occurrence_count": 6,
       "other_dates": [
         "2027-01-28T21:00:00+00:00",
         "2027-02-04T21:00:00+00:00",
         "2027-02-11T21:00:00+00:00",
-        "2027-02-18T21:00:00+00:00"
+        "2027-02-18T21:00:00+00:00",
+        "2027-02-25T21:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -1722,6 +1723,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13035849",
+      "source": "engage",
+      "title": "From Nervous to Noticed: Ace Your Professional School Interviews",
+      "start": "2027-01-26T22:00:00+00:00",
+      "end": "2027-01-26T23:00:00+00:00",
+      "location": "221 Love Library South",
+      "org": "Explore Center",
+      "category": "ThoughtfulLearning",
+      "url": "https://unl.campuslabs.com/engage/event/13035849",
+      "description": "This interactive workshop will help you prepare for professional school interviews by covering common interview formats, strategies for answering challenging questions, tips for presenting yourself professionally, and ways to stand out as a strong candidate. Whether you have an interview scheduled or are expecting…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:201509@events.unl.edu",
       "source": "unl",
       "title": "CAS Inquire",
@@ -1747,6 +1765,23 @@
       "other_dates": [
         "2027-02-23T23:00:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12554805",
+      "source": "engage",
+      "title": "CAS Inquire: Woošgą pįį and Decolonial Thought",
+      "start": "2027-01-26T23:00:00+00:00",
+      "end": "2027-01-27T00:00:00+00:00",
+      "location": "Jackie Gaughan Multicultural Center: Ubuntu Room 202",
+      "org": "College of Arts and Sciences",
+      "category": "ThoughtfulLearning",
+      "url": "https://unl.campuslabs.com/engage/event/12554805",
+      "description": "In Indigenous traditions our livelihoods as humans rely upon the livelihoods of the beings with whom we share this world. This lecture will discuss how these connections have been disrupted, resulting in social inequities and health impacts seen today. The rise and support of decolonial projects aim to reinstate woog…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3188,7 +3223,7 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 7,
+      "occurrence_count": 8,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
@@ -3213,11 +3248,12 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 4,
+      "occurrence_count": 5,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
-        "2027-02-25T01:30:00+00:00"
+        "2027-02-25T01:30:00+00:00",
+        "2027-02-26T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3398,6 +3434,74 @@
         "casnr",
         "architecture"
       ],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204703@events.unl.edu",
+      "source": "unl",
+      "title": "PlantNebraska Plant Talk: Rare Plant Conservation in the Great Plains",
+      "start": "2027-02-25T18:00:00+00:00",
+      "end": "2027-02-25T19:00:00+00:00",
+      "location": "",
+      "org": "PlantNebraska",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/25/204703/",
+      "description": "PlantNebraska will offer a free Plant Talk webinar on Rare Plant Conservation in the Great Plains on Thursday, February 25, at 12 noon CT on Zoom. \n\nDr. Katharine Hogan, Director of Conservation at Lauritzen Gardens, will discuss what makes the Great Plains such a unique region within North American rare plant…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204886@events.unl.edu",
+      "source": "unl",
+      "title": "Supporting International Students Success Series: Pathways to Belonging",
+      "start": "2027-02-25T20:00:00+00:00",
+      "end": "2027-02-25T21:00:00+00:00",
+      "location": "ISSO 2027 (https://unl.zoom.us/s/96102170899)",
+      "org": "Center for Transformative Teaching",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/25/204886/",
+      "description": "International students bring diverse identities, perspectives, experiences, and ways of understanding the world to the UNL community. However, broad labels such as \"international student\" can sometimes obscure that diversity or lead to assumptions about students' backgrounds, experiences, and needs. This session…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:203714@events.unl.edu",
+      "source": "unl",
+      "title": "Excavating Working Lives at Pompeii",
+      "start": "2027-02-25T23:00:00+00:00",
+      "end": "2027-02-25T23:00:00+00:00",
+      "location": "Sheldon Museum of Art Room Ethel S. Abbott Auditorium",
+      "org": "Jared Benton",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/25/203714/",
+      "description": "Pompeii has long occupied a privileged place in modern imaginings of the Roman past. Beyond the city's well-known monuments, however, lies a well of data that has barely begun to be tapped. This talk will introduce the research program of Tulane University's Pompeii I.14 Project, an interdisciplinary excavation…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199767@events.unl.edu",
+      "source": "unl",
+      "title": "Shucked",
+      "start": "2027-02-26T01:30:00+00:00",
+      "end": "2027-02-26T01:30:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/25/199767/",
+      "description": "Maizy and Beau are getting hitched, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? \n\nIncluding the knockout songs 'Woman of the World', 'Somebody Will' and 'Independently Owned', this Broadway hit about an unlikely…",
+      "units": [],
       "occurrence_count": 1,
       "other_dates": [],
       "noise_penalty": 0,
