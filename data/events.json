@@ -1,60 +1,15 @@
 {
-  "generated_at": "2026-12-29T16:57:47.885977+00:00",
+  "generated_at": "2026-12-30T16:50:07.337567+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 604
+      "raw_count": 601
     },
     "engage": {
-      "raw_count": 78
+      "raw_count": 85
     }
   },
   "events": [
-    {
-      "id": "unl:204827-982547@events.unl.edu",
-      "source": "unl",
-      "title": "NIC Holiday Hours",
-      "start": "2026-12-30T14:00:00+00:00",
-      "end": "2026-12-30T23:00:00+00:00",
-      "location": "Nebraska Innovation Campus Room",
-      "org": "Nebraska Innovation Campus",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/30/204827/",
-      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
-      "units": [],
-      "occurrence_count": 5,
-      "other_dates": [
-        "2026-12-31T14:00:00+00:00",
-        "2027-01-01T14:00:00+00:00",
-        "2027-01-02T14:00:00+00:00",
-        "2027-01-03T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978331@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-30T15:00:00+00:00",
-      "end": "2026-12-30T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/30/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2026-12-31T15:00:00+00:00",
-        "2027-01-01T15:00:00+00:00",
-        "2027-01-02T15:00:00+00:00",
-        "2027-01-03T15:00:00+00:00",
-        "2027-01-04T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:204825@events.unl.edu",
       "source": "unl",
@@ -70,6 +25,50 @@
       "occurrence_count": 2,
       "other_dates": [
         "2027-01-01T13:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982548@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2026-12-31T14:00:00+00:00",
+      "end": "2026-12-31T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/31/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 4,
+      "other_dates": [
+        "2027-01-01T14:00:00+00:00",
+        "2027-01-02T14:00:00+00:00",
+        "2027-01-03T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978332@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2026-12-31T15:00:00+00:00",
+      "end": "2026-12-31T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2026/12/31/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2027-01-01T15:00:00+00:00",
+        "2027-01-02T15:00:00+00:00",
+        "2027-01-03T15:00:00+00:00",
+        "2027-01-04T15:00:00+00:00",
+        "2027-01-05T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -766,9 +765,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13022867",
       "description": "Join us every Thursday at 5pm in Union 234 to hang out, talk, and have a good time. Following social hour, we have weekly meetings at 6pm to discuss varying topics related to the LGBTQA+ community and do fun activities. Check our Instagram Page for more details!",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-22T00:00:00+00:00"
+        "2027-01-22T00:00:00+00:00",
+        "2027-01-29T00:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -785,9 +785,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13021760",
       "description": "A Bible study group fellowship night on City Campus at UNL.",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-22T00:00:00+00:00"
+        "2027-01-22T00:00:00+00:00",
+        "2027-01-29T00:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -804,9 +805,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12986818",
       "description": "SustainUNL holds weekly meetings every Thursday from 7-8 PM in the Nebraska Union. We use this time to organize community volunteering and activism as well as to facilitate conversations about sustainability and how we can be eco-friendly in our own lives. Everyone is welcome to attend--we love to see new faces!",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-22T01:00:00+00:00"
+        "2027-01-22T01:00:00+00:00",
+        "2027-01-29T01:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -823,9 +825,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13024139",
       "description": "Khaos gaming: a meeting where members can play and try new ttrpg systems Creative night: Creative night is to work on creative projects together",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-22T01:00:00+00:00"
+        "2027-01-22T01:00:00+00:00",
+        "2027-01-29T01:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -2003,6 +2006,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:12490248",
+      "source": "engage",
+      "title": "Popcorn Pop-Up: UPC -AND- Global Experiences",
+      "start": "2027-01-28T21:00:00+00:00",
+      "end": "2027-01-28T22:00:00+00:00",
+      "location": "Nebraska Union: The Crib",
+      "org": "Global Experiences",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/12490248",
+      "description": "Popcorn Pop-Up is the best hour of the week. An afternoon social hour with fellow Huskers. It’s free for every student, staff, and faculty with NCard. Snack on fresh-popped popcorn directly from the kettle. Join in the activity while learning about campus organizations and departments. Mingle with friends and new…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:203399@events.unl.edu",
       "source": "unl",
       "title": "Study Abroad Info Session: Brazil Music, Art and Activism",
@@ -2030,6 +2050,40 @@
       "category": null,
       "url": "http://events.unl.edu/2027/01/28/200434/",
       "description": "Students can explore and interact with a multitude of Recognized Student Organizations (RSOs) for social, professional and leadership interests.\n\nRSO members and officers will be on hand to provide details about their organization and answer questions from prospective new members.\n\nAll Huskers are encouraged to attend…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13019547",
+      "source": "engage",
+      "title": "Spelling Bee",
+      "start": "2027-01-28T22:00:00+00:00",
+      "end": "2027-01-29T00:00:00+00:00",
+      "location": "Swanson Auditorium",
+      "org": "University Program Council",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/13019547",
+      "description": "Spelling Bee will be an individual, elimination-style competition where students compete to correctly spell words across multiple rounds. Participants will compete for the title of Spelling Bee Champion, with prizes awarded to the winner, two runners-up and a giveaway for all participants. Students will be able to…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12824898",
+      "source": "engage",
+      "title": "2027 Spring Nvolvement Fair",
+      "start": "2027-01-28T22:00:00+00:00",
+      "end": "2027-01-29T00:30:00+00:00",
+      "location": "Nebraska Union | Centennial Room",
+      "org": "",
+      "category": "Social",
+      "url": "https://unl.campuslabs.com/engage/event/12824898",
+      "description": "During the 2027 Spring Nvolvement Fair, students can explore and interact with a multitude of Recognized Student Organizations (RSOs) for social, professional and leadership interests. RSO members and officers will be on hand to provide details about their organization and answer questions from prospective new…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -3233,7 +3287,7 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 9,
+      "occurrence_count": 10,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
@@ -3258,7 +3312,7 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 6,
+      "occurrence_count": 7,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
@@ -3513,9 +3567,10 @@
       "url": "http://events.unl.edu/2027/02/25/199767/",
       "description": "Maizy and Beau are getting hitched, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? \n\nIncluding the knockout songs 'Woman of the World', 'Somebody Will' and 'Independently Owned', this Broadway hit about an unlikely…",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-02-27T01:30:00+00:00"
+        "2027-02-27T01:30:00+00:00",
+        "2027-02-28T01:30:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -3531,6 +3586,57 @@
       "category": null,
       "url": "http://events.unl.edu/2027/02/27/204457/",
       "description": "Connect with climbers from around the Mid-West as they gather for the 30th Annual Flatland Climbing Festival. Enjoy the atmosphere and possibly win some sweet gear from local vendors. Everyone is encouraged to come be a part of this awesome event!\n\nThe Flatland Climbing Festival is open to all climbers with three…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204458@events.unl.edu",
+      "source": "unl",
+      "title": "Flatland Climbing Festival",
+      "start": "2027-02-27T19:00:00+00:00",
+      "end": "2027-02-27T22:00:00+00:00",
+      "location": "Outdoor Adventures Center Room",
+      "org": "Audrey Krimm",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/27/204458/",
+      "description": "Connect with climbers from around the Mid-West as they gather for the 30th Annual Flatland Climbing Festival. Enjoy the atmosphere and possibly win some sweet gear from local vendors. Everyone is encouraged to come be a part of this awesome event!\n\nThe Flatland Climbing Festival is open to all climbers with three…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204907@events.unl.edu",
+      "source": "unl",
+      "title": "Curator Tour of 'Marsden Hartley: A Sense of Place' with Christian Wurst",
+      "start": "2027-02-27T20:00:00+00:00",
+      "end": "2027-02-27T21:00:00+00:00",
+      "location": "Sheldon Museum of Art Room",
+      "org": "Sheldon Museum",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/27/204907/",
+      "description": "Join Sheldon's associate curator for exhibitions, Christian Wurst for a tour of the exhibition he organized \"Marsden Hartley: A Sense of Place.\"",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199769@events.unl.edu",
+      "source": "unl",
+      "title": "Shucked",
+      "start": "2027-02-27T20:00:00+00:00",
+      "end": "2027-02-27T20:00:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/27/199769/",
+      "description": "Maizy and Beau are getting hitched, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? \n\nIncluding the knockout songs 'Woman of the World', 'Somebody Will' and 'Independently Owned', this Broadway hit about an unlikely…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
