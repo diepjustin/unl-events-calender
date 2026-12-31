@@ -1,78 +1,15 @@
 {
-  "generated_at": "2026-12-30T16:50:07.337567+00:00",
+  "generated_at": "2026-12-31T16:58:59.812062+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 601
+      "raw_count": 599
     },
     "engage": {
-      "raw_count": 85
+      "raw_count": 87
     }
   },
   "events": [
-    {
-      "id": "unl:204825@events.unl.edu",
-      "source": "unl",
-      "title": "The Mill Coffee and Bistro Closed",
-      "start": "2026-12-31T13:00:00+00:00",
-      "end": "2027-01-01T00:00:00+00:00",
-      "location": "The Mill Coffee & Bistro Room",
-      "org": "The Mill Coffee & Bistro",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/31/204825/",
-      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
-      "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-01-01T13:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:204827-982548@events.unl.edu",
-      "source": "unl",
-      "title": "NIC Holiday Hours",
-      "start": "2026-12-31T14:00:00+00:00",
-      "end": "2026-12-31T23:00:00+00:00",
-      "location": "Nebraska Innovation Campus Room",
-      "org": "Nebraska Innovation Campus",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/31/204827/",
-      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
-      "units": [],
-      "occurrence_count": 4,
-      "other_dates": [
-        "2027-01-01T14:00:00+00:00",
-        "2027-01-02T14:00:00+00:00",
-        "2027-01-03T14:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
-    {
-      "id": "unl:200835-978332@events.unl.edu",
-      "source": "unl",
-      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2026-12-31T15:00:00+00:00",
-      "end": "2026-12-31T15:00:00+00:00",
-      "location": "",
-      "org": "Kate Dean",
-      "category": null,
-      "url": "http://events.unl.edu/2026/12/31/200835/",
-      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
-      "units": [],
-      "occurrence_count": 60,
-      "other_dates": [
-        "2027-01-01T15:00:00+00:00",
-        "2027-01-02T15:00:00+00:00",
-        "2027-01-03T15:00:00+00:00",
-        "2027-01-04T15:00:00+00:00",
-        "2027-01-05T15:00:00+00:00"
-      ],
-      "noise_penalty": 0,
-      "noise_reason": null
-    },
     {
       "id": "unl:204699@events.unl.edu",
       "source": "unl",
@@ -105,6 +42,66 @@
       "occurrence_count": 2,
       "other_dates": [
         "2027-01-08T06:05:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204826@events.unl.edu",
+      "source": "unl",
+      "title": "The Mill Coffee and Bistro Closed",
+      "start": "2027-01-01T13:00:00+00:00",
+      "end": "2027-01-02T00:00:00+00:00",
+      "location": "The Mill Coffee & Bistro Room",
+      "org": "The Mill Coffee & Bistro",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/01/204826/",
+      "description": "The Mill Coffee and Bistro is closed December 24-25, and December 31-January 1.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204827-982549@events.unl.edu",
+      "source": "unl",
+      "title": "NIC Holiday Hours",
+      "start": "2027-01-01T14:00:00+00:00",
+      "end": "2027-01-01T23:00:00+00:00",
+      "location": "Nebraska Innovation Campus Room",
+      "org": "Nebraska Innovation Campus",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/01/204827/",
+      "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
+      "units": [],
+      "occurrence_count": 3,
+      "other_dates": [
+        "2027-01-02T14:00:00+00:00",
+        "2027-01-03T14:00:00+00:00"
+      ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:200835-978333@events.unl.edu",
+      "source": "unl",
+      "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
+      "start": "2027-01-01T15:00:00+00:00",
+      "end": "2027-01-01T15:00:00+00:00",
+      "location": "",
+      "org": "Kate Dean",
+      "category": null,
+      "url": "http://events.unl.edu/2027/01/01/200835/",
+      "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
+      "units": [],
+      "occurrence_count": 60,
+      "other_dates": [
+        "2027-01-02T15:00:00+00:00",
+        "2027-01-03T15:00:00+00:00",
+        "2027-01-04T15:00:00+00:00",
+        "2027-01-05T15:00:00+00:00",
+        "2027-01-06T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -2091,6 +2088,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13027982",
+      "source": "engage",
+      "title": "D3 at ImOn Ice Arena",
+      "start": "2027-01-29T18:00:00+00:00",
+      "end": "2027-01-30T19:00:00+00:00",
+      "location": "ImOn Ice",
+      "org": "UNL Men's Ice Hockey Club",
+      "category": "Athletics",
+      "url": "https://unl.campuslabs.com/engage/event/13027982",
+      "description": "D3 will travel out and play two games at ImOn Ice Arena",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:200275@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Conference for Undergraduate Wisdom in Mathematics 2027",
@@ -2140,6 +2154,23 @@
       "other_dates": [
         "2027-02-20T01:30:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:13030658",
+      "source": "engage",
+      "title": "K- State vs UNL Lacrosse",
+      "start": "2027-01-30T03:00:00+00:00",
+      "end": "2027-01-30T05:30:00+00:00",
+      "location": "Cook Pavillion",
+      "org": "UNL Men's Lacrosse",
+      "category": "Athletics",
+      "url": "https://unl.campuslabs.com/engage/event/13030658",
+      "description": "Kansas State vs Nebraska Conference game",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2227,8 +2258,10 @@
       "url": "http://events.unl.edu/2027/01/31/204454/",
       "description": "Join Sheldon Museum of Art for an engaging discussion that brings literature and visual art together. Curated Chapters invites readers and art lovers to explore how literature can create connections with works of art. This program begins with a 60-minute discussion in Sheldon's boardroom where readers will reflect on…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-28T20:30:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3287,7 +3320,7 @@
       "url": "http://events.unl.edu/2027/02/18/203745/",
       "description": "Composed of dozens of brief scenes, the play shifts rapidly across characters and situations, exploring how we process, share, and sometimes fail to understand the information that surrounds us. Both playful and poignant, Caryl Churchill's structure invites audiences to make connections across seemingly disparate…",
       "units": [],
-      "occurrence_count": 10,
+      "occurrence_count": 11,
       "other_dates": [
         "2027-02-20T01:30:00+00:00",
         "2027-02-21T01:30:00+00:00",
@@ -3388,8 +3421,10 @@
       "units": [
         "casnr"
       ],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-02-28T20:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3619,7 +3654,7 @@
       "org": "Sheldon Museum",
       "category": null,
       "url": "http://events.unl.edu/2027/02/27/204907/",
-      "description": "Join Sheldon's associate curator for exhibitions, Christian Wurst for a tour of the exhibition he organized \"Marsden Hartley: A Sense of Place.\"",
+      "description": "Join Sheldon's associate curator for exhibitions, Christian Wurst for a tour of the exhibition he organized \"Marsden Hartley: A Sense of Place.\" \n\nMarsden Hartley: A Sense of Place is organized by Christian Wurst, Associate Curator for Exhibitions.\n\nExhibition support provided by David Clark and Jay Conrad, Shannon…",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
@@ -3636,6 +3671,23 @@
       "org": "Andrea Fabiano",
       "category": null,
       "url": "http://events.unl.edu/2027/02/27/199769/",
+      "description": "Maizy and Beau are getting hitched, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? \n\nIncluding the knockout songs 'Woman of the World', 'Somebody Will' and 'Independently Owned', this Broadway hit about an unlikely…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:199771@events.unl.edu",
+      "source": "unl",
+      "title": "Shucked",
+      "start": "2027-02-28T19:30:00+00:00",
+      "end": "2027-02-28T19:30:00+00:00",
+      "location": "Lied Center for Performing Arts Room Lied Center Main Stage",
+      "org": "Andrea Fabiano",
+      "category": null,
+      "url": "http://events.unl.edu/2027/02/28/199771/",
       "description": "Maizy and Beau are getting hitched, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? \n\nIncluding the knockout songs 'Woman of the World', 'Somebody Will' and 'Independently Owned', this Broadway hit about an unlikely…",
       "units": [],
       "occurrence_count": 1,
