@@ -1,53 +1,51 @@
 {
-  "generated_at": "2027-01-01T17:07:36.335960+00:00",
+  "generated_at": "2027-01-02T15:59:07.555864+00:00",
   "window_days": 60,
   "sources": {
     "unl": {
-      "raw_count": 595
+      "raw_count": 591
     },
     "engage": {
-      "raw_count": 88
+      "raw_count": 93
     }
   },
   "events": [
     {
-      "id": "unl:204827-982550@events.unl.edu",
+      "id": "unl:204827-982551@events.unl.edu",
       "source": "unl",
       "title": "NIC Holiday Hours",
-      "start": "2027-01-02T14:00:00+00:00",
-      "end": "2027-01-02T23:00:00+00:00",
+      "start": "2027-01-03T14:00:00+00:00",
+      "end": "2027-01-03T23:00:00+00:00",
       "location": "Nebraska Innovation Campus Room",
       "org": "Nebraska Innovation Campus",
       "category": null,
-      "url": "http://events.unl.edu/2027/01/02/204827/",
+      "url": "http://events.unl.edu/2027/01/03/204827/",
       "description": "The NIC administrative office will be closed December 23 through January 3. Regular business hours will resume on Monday, January 4, 2027.\n\nThe Mill Coffee & Bistro will be closed December 24-25 and December 31-January 1.\n\nThe Nebraska Nova office will be closed December 24-28 and January 1. It will close early at…",
       "units": [],
-      "occurrence_count": 2,
-      "other_dates": [
-        "2027-01-03T14:00:00+00:00"
-      ],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
     {
-      "id": "unl:200835-978334@events.unl.edu",
+      "id": "unl:200835-978335@events.unl.edu",
       "source": "unl",
       "title": "Nebraska Nonprofit Management Institute - Understanding Nonprofit Financial Statements",
-      "start": "2027-01-02T15:00:00+00:00",
-      "end": "2027-01-02T15:00:00+00:00",
+      "start": "2027-01-03T15:00:00+00:00",
+      "end": "2027-01-03T15:00:00+00:00",
       "location": "",
       "org": "Kate Dean",
       "category": null,
-      "url": "http://events.unl.edu/2027/01/02/200835/",
+      "url": "http://events.unl.edu/2027/01/03/200835/",
       "description": "Virtual asynchronous course. Learn to read and interpret financial statements,\nread and analyze financial reports and case studies, develop foundational knowledge to prepare you for advanced courses.",
       "units": [],
       "occurrence_count": 60,
       "other_dates": [
-        "2027-01-03T15:00:00+00:00",
         "2027-01-04T15:00:00+00:00",
         "2027-01-05T15:00:00+00:00",
         "2027-01-06T15:00:00+00:00",
-        "2027-01-07T15:00:00+00:00"
+        "2027-01-07T15:00:00+00:00",
+        "2027-01-08T15:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -182,10 +180,11 @@
       "url": "https://unl.campuslabs.com/engage/event/13010771",
       "description": "An event where people can come and participate in the current active ttrpg campaign",
       "units": [],
-      "occurrence_count": 3,
+      "occurrence_count": 4,
       "other_dates": [
         "2027-01-17T18:00:00+00:00",
-        "2027-01-24T18:00:00+00:00"
+        "2027-01-24T18:00:00+00:00",
+        "2027-01-31T18:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -431,7 +430,7 @@
       "url": "http://events.unl.edu/2027/01/13/204687/",
       "description": "To schedule an appointment with the financial consultant while they are on campus, go to https://shared.tiaa.org/public/publictools/events/meetingatworkplace?employerId=1-AC9T-209.\n\nDuring your consultation, you will be able to:\n*Ask questions about saving for retirement and other goals\n*Evaluate investment choices…",
       "units": [],
-      "occurrence_count": 7,
+      "occurrence_count": 8,
       "other_dates": [
         "2027-01-14T14:00:00+00:00",
         "2027-02-02T14:00:00+00:00",
@@ -915,9 +914,10 @@
       "url": "https://unl.campuslabs.com/engage/event/12995063",
       "description": "Group meeting for the whole leadership team!",
       "units": [],
-      "occurrence_count": 2,
+      "occurrence_count": 3,
       "other_dates": [
-        "2027-01-24T21:00:00+00:00"
+        "2027-01-24T21:00:00+00:00",
+        "2027-01-31T21:00:00+00:00"
       ],
       "noise_penalty": 0,
       "noise_reason": null
@@ -1497,8 +1497,10 @@
       "url": "https://unl.campuslabs.com/engage/event/13023256",
       "description": "These are weekly informational meetings for morale members to prepare for HuskerThon as well as stay updated on different events coming up within the organization.",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-01-31T22:15:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2228,6 +2230,23 @@
       "noise_reason": null
     },
     {
+      "id": "engage:13030657",
+      "source": "engage",
+      "title": "UMD vs Nebraska Mens Lacrosse",
+      "start": "2027-01-31T19:00:00+00:00",
+      "end": "2027-01-31T20:30:00+00:00",
+      "location": "Cook Pavillion",
+      "org": "UNL Men's Lacrosse",
+      "category": "Athletics",
+      "url": "https://unl.campuslabs.com/engage/event/13030657",
+      "description": "UMD Mens vs UNL Mens Lacrosse",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
       "id": "unl:204454@events.unl.edu",
       "source": "unl",
       "title": "Curated Chapters Book Club",
@@ -2243,6 +2262,23 @@
       "other_dates": [
         "2027-02-28T20:30:00+00:00"
       ],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "engage:12989897",
+      "source": "engage",
+      "title": "Student Mobilization Leadership Team Meeting",
+      "start": "2027-02-01T00:30:00+00:00",
+      "end": "2027-02-01T03:15:00+00:00",
+      "location": "Union Regency Suites Rooms (A, B, and C)",
+      "org": "Student Mobilization",
+      "category": "Spirituality",
+      "url": "https://unl.campuslabs.com/engage/event/12989897",
+      "description": "Students will come and receive extra content on faith leadership skills.",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -2391,8 +2427,10 @@
       "url": "http://events.unl.edu/2027/02/03/202658/",
       "description": "Providing UNL students with free and discreet access to basic clothing items and accessories.\n\nItems available at Husker Closet Pop-Up:\n* Everyday basics and trendy clothing for ages 18-25 years, in adult sizes\n* Pants: jeans, leggings, joggers, shorts\n* Tops: t-shirts, blouses, button-up shirts, \n* Sweaters, hoodies,…",
       "units": [],
-      "occurrence_count": 1,
-      "other_dates": [],
+      "occurrence_count": 2,
+      "other_dates": [
+        "2027-03-03T15:00:00+00:00"
+      ],
       "noise_penalty": 0,
       "noise_reason": null
     },
@@ -3687,6 +3725,23 @@
       "category": null,
       "url": "http://events.unl.edu/2027/03/01/204804/",
       "description": "Human personalities are wired in diverse and powerful ways, and two of the most commonly discussed orientations, introversion and extroversion, represent different but equally valuable approaches to thinking, communicating, and engaging with others. Rather than existing in opposition, these traits can function as…",
+      "units": [],
+      "occurrence_count": 1,
+      "other_dates": [],
+      "noise_penalty": 0,
+      "noise_reason": null
+    },
+    {
+      "id": "unl:204876@events.unl.edu",
+      "source": "unl",
+      "title": "Century Club",
+      "start": "2027-03-02T17:30:00+00:00",
+      "end": "2027-03-02T18:30:00+00:00",
+      "location": "Century Club: Course management efficiency (https://unl.zoom.us/j/96514198719)",
+      "org": "Center for Transformative Teaching",
+      "category": null,
+      "url": "http://events.unl.edu/2027/03/02/204876/",
+      "description": "Chris will present ways that he uses Claude to cut down on the time it takes to manage his course.\n\nClick the link below to register for Century Club Workshops.",
       "units": [],
       "occurrence_count": 1,
       "other_dates": [],
